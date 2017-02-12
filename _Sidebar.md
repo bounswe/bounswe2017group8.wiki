@@ -13,4 +13,4 @@
 
 ### Meeting Notes
 
-* Meeting-1
+* [Meeting-1](https://github.com/bounswe/bounswe2017group8/wiki/Meeting-1-(12.02.2017))
