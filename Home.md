@@ -1,6 +1,12 @@
 Welcome to the bounswe2017group8 wiki!
 
 # Who are we?
-
-[Alper Tunga](https://github.com/spctr)
-[Buğrahan Taşdan](https://github.com/abtasdan)
+* [Alper Tunga](https://github.com/spctr)
+* [Buğrahan Taşdan](https://github.com/abtasdan)
+* [Burak Sofu](https://github.com/buraksofu)
+* [Halil Ozan Akgül](https://github.com/halilozanakgul)
+* Harun Zengin
+* [Onur Kalınağaç](https://github.com/Onurklngc)
+* [Ozan Kınasakal](https://github.com/ozanknskl)
+* [Pınar Baki](https://github.com/bakipin)
+* [Utku Bozdoğan](https://github.com/UtkuBozdogan)
