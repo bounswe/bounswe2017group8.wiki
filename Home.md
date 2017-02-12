@@ -9,4 +9,5 @@ Welcome to the bounswe2017group8 wiki!
 * [Onur Kalınağaç](https://github.com/Onurklngc)
 * [Ozan Kınasakal](https://github.com/bounswe/bounswe2017group8/wiki/Ozan-K%C4%B1nasakal)
 * [Pınar Baki](https://github.com/bakipin)
+* [Rahmetullah Varol](https://github.com/rvarol)
 * [Utku Bozdoğan](https://github.com/UtkuBozdogan)
