@@ -7,6 +7,6 @@ Welcome to the bounswe2017group8 wiki!
 * [Halil Ozan Akgül](https://github.com/halilozanakgul)
 * Harun Zengin
 * [Onur Kalınağaç](https://github.com/Onurklngc)
-* [Ozan Kınasakal](https://github.com/ozanknskl)
+* [Ozan Kınasakal](https://github.com/bounswe/bounswe2017group8/wiki/Ozan-K%C4%B1nasakal)
 * [Pınar Baki](https://github.com/bakipin)
 * [Utku Bozdoğan](https://github.com/UtkuBozdogan)
