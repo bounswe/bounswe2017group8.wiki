@@ -1,4 +1,4 @@
-**Group Members**
+### Group Members
 
 * Alper Tunga
 * Buğrahan Taşdan
@@ -10,6 +10,6 @@
 * Pınar Baki
 * Utku Bozdoğan
 
-**Meeting Notes**
+### Meeting Notes
 
 * Meeting-1
