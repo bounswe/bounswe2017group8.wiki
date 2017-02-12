@@ -8,6 +8,7 @@
 * Onur Kalınağaç
 * [Ozan Kınasakal](https://github.com/bounswe/bounswe2017group8/wiki/Ozan-K%C4%B1nasakal)
 * Pınar Baki
+* [Rahmetullah Varo](https://github.com/bounswe/bounswe2017group8/wiki/Rahmetullah-Varol)
 * Utku Bozdoğan
 
 ### Meeting Notes
