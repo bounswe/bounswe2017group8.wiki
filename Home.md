@@ -10,4 +10,4 @@ Welcome to the bounswe2017group8 wiki!
 * [Ozan Kınasakal](https://github.com/bounswe/bounswe2017group8/wiki/Ozan-K%C4%B1nasakal)
 * [Pınar Baki](https://github.com/bakipin)
 * [Rahmetullah Varol](https://github.com/bounswe/bounswe2017group8/wiki/Rahmetullah-Varol)
-* [Utku Bozdoğan](https://github.com/UtkuBozdogan)
+* [Utku Bozdoğan](https://github.com/bounswe/bounswe2017group8/wiki/Utku-Bozdo%C4%9Fan)
