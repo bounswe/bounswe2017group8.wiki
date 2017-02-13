@@ -7,7 +7,7 @@ APIs are consistent way of communicating between two systems with given set of r
 Our research will focus on IBM Watson APIs:
 
 * AlchemyAPI
-* Conversation
+* [Conversation](https://github.com/bounswe/bounswe2017group8/wiki/Conversation)
 * Language Translator
 * [Natural Language Classifier](https://github.com/bounswe/bounswe2017group8/wiki/Natural-Language-Classifier)
 * Personality Insights
