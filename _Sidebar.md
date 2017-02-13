@@ -1,6 +1,6 @@
 ### Group Members
 
-* Alpertunga Ertin
+* [Alpertunga Ertin](https://github.com/bounswe/bounswe2017group8/wiki/Alpertunga-Ertin)
 * [Ahmet Buğrahan Taşdan](https://github.com/bounswe/bounswe2017group8/wiki/Ahmet-Bu%C4%9Frahan-Ta%C5%9Fdan)
 * [Burak Sofu](https://github.com/bounswe/bounswe2017group8/wiki/Burak-Sofu)
 * [Halil Ozan Akgül](https://github.com/bounswe/bounswe2017group8/wiki/Halil-Ozan-Akg%C3%BCl)
