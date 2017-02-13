@@ -128,4 +128,89 @@ The resulting JSON response is as follows:
 }
 ````
 
-In this example, we can see that Watson API is able to detect and recognize the face of one of the prominent intellectuals of our time.
+In this example, we can see that Watson API is able to detect and recognize the face of one of the prominent 
+intellectuals of our time.
+
+### Custom Classifiers
+
+The default classifier is usually able to detect if a robot is present in an image we give as an input. But we might not be content with such a broad specification. We might want the classifier to be able to determine the specific robot model in our image. Unfortunately, this is not possible if we use the default classifier IBM provides us. This is when training our custom classifier would prove useful.
+
+Let us assume there are 4 different robot models we are interested in and we  would like to be able to tell them apart. The robot models are; Baxter, Asimo, R2D2 and Naobot. We may gather some images from the Internet and create a data set. Some example images may be as follows (to access the complete data set used in this example click [here](https://github.com/rvarol/IBM_Watson/tree/master/images/robots)):
+
+**Baxter:**
+
+<img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/baxter/baxter01.jpg" alt="Baxter 1" height="120"><img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/baxter/baxter02.png" alt="Baxter 2" height="120"><img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/baxter/baxter03.jpg" alt="Baxter 3" height="120">
+
+**ASIMO:**
+
+<img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/asimo/asimo_01.jpg" alt="ASIMO 1" height="120"><img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/asimo/asimo_02.jpg" alt="ASIMO 2" height="120"><img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/asimo/asimo_03.jpg" alt="ASIMO 3" height="120">
+
+**R2D2:**
+
+<img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/r2d2/r2d2_01.jpg" alt="R2D2 1" height="120"><img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/r2d2/r2d2_02.jpg" alt="R2D2 2" height="120"><img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/r2d2/r2d2_03.jpg" alt="R2D2 3" height="120">
+
+**Naobot:**
+
+<img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/naobot/naobot01.jpg" alt="Naobot 1" height="120"><img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/naobot/naobot02.jpg" alt="Naobot 2" height="120"><img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/naobot/naobot03.png" alt="Naobot 3" height="120">
+
+The IBM Watson API requires each distinct class of images to be uploaded as a zip file  named ````{class_name}_positive_examples.zip````, where ````{class_name}```` is the name we would like to give to this class of images. We can also provide negative images which we don't want our classifier to associate with any of our classes. Negative images can be useful if we know that our classifier might encounter some images that look like one of our classes but is not quite what we want.
+
+We can use the following curl command to train a classifier using our example data set:
+
+````python
+curl -X POST -F "baxter_positive_examples=@baxter_positive_examples.zip" -F "asimo_positive_examples=@asimo_positive_examples.zip" -F "r2d2_positive_examples=@r2d2_positive_examples.zip" -F "naobot_positive_examples=@naobot_positive_examples.zip" -F "name=robots" "https://gateway-a.watsonplatform.net/visual-recognition/api/v3/classifiers?api_key={api_key}&version=2016-05-20"
+````
+
+The ````name```` parameters specifies the name we would like to give to our classifier. This request will be responded with a JSON data similar to the following:
+
+````json
+{
+    "classifier_id": "robots_699593515",
+    "name": "robots",
+    "owner": "f2bf8eb3-d845-4929-9f89-29aa390c109c",
+    "status": "training",
+    "created": "2017-02-13T08:11:30.260Z",
+    "classes": [
+        {"class": "r2d2"},
+        {"class": "naobot"},
+        {"class": "baxter"},
+        {"class": "asimo"}
+    ]
+}
+````
+
+We want to note the classifier ID somewhere as we will need to use it when we want to invoke this classifier later. Now let us use this classifier to identify a robot in an image that is not in our training data set, such as the following:
+
+<img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/robottest01.jpg" alt="ASIMO Test Image" height="360">
+
+As response we get the following JSON code:
+
+````python
+{
+  "images": [
+    {
+      "image": "test02.jpg",
+      "classifiers": [
+        {
+          "classes": [
+            {
+              "score": 0.950742,
+              "class": "asimo"
+            },
+            {
+              "score": 0.154836,
+              "class": "naobot"
+            }
+          ],
+          "classifier_id": "robots_699593515",
+          "name": "robots"
+        }
+      ]
+    }
+  ],
+  "custom_classes": 4,
+  "images_processed": 1
+}
+````
+
+Our custom classifier have successfully identified the robot in out test image. From this example we can see that even with such a scarce data set as we have used in this example, we can still train a reasonable classifier to identify different models of robots. With more data, this API can be used for very interesting applications.
