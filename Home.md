@@ -2,7 +2,7 @@ Welcome to the bounswe2017group8 wiki!
 
 # Who are we?
 * [Alper Tunga](https://github.com/spctr)
-* [Buğrahan Taşdan](https://github.com/abtasdan)
+* [Buğrahan Taşdan](https://github.com/bounswe/bounswe2017group8/wiki/Bu%C4%9Frahan-Ta%C5%9Fdan)
 * [Burak Sofu](https://github.com/buraksofu)
 * [Halil Ozan Akgül](https://github.com/halilozanakgul)
 * Harun Zengin
