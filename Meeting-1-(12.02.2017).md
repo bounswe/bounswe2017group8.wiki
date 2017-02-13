@@ -14,7 +14,7 @@
 
 ### Before the meeting
 
-A group on Telegram application was created.
+A communication group on Telegram application was created.
 
 Everybody was motivated to choose his/her favourite APIs.
 
