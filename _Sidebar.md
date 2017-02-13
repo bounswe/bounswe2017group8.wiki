@@ -1,7 +1,7 @@
 ### Group Members
 
 * Alper Tunga
-* [Ahmet Buğrahan Taşdan](https://github.com/bounswe/bounswe2017group8/wiki/Bu%C4%9Frahan-Ta%C5%9Fdan)
+* [Ahmet Buğrahan Taşdan](https://github.com/bounswe/bounswe2017group8/wiki/Ahmet-Bu%C4%9Frahan-Ta%C5%9Fdan)
 * [Burak Sofu](https://github.com/bounswe/bounswe2017group8/wiki/Burak-Sofu)
 * Halil Ozan Akgül
 * Harun Zengin
