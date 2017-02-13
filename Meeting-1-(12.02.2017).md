@@ -37,6 +37,8 @@ Doodle survey was created for choosing the weekly regular meeting time.
 
 It is decided to use issues part actively to distribute tasks and to follow easily which task is assigned to whom with which deadline.
 
-Everybody is going to write his/her research area about IBM Watson to [the related issue](https://github.com/bounswe/bounswe2017group8/issues/5).
+Each member will create a personal page until Tuesday morning. 
+
+Everybody is going to write his/her research area about IBM Watson API to [the related issue](https://github.com/bounswe/bounswe2017group8/issues/5) and then add its page on Wiki API part until Tuesday morning.
 
 <img src="http://i.hizliresim.com/YqnQ6Z.jpg"></a>
