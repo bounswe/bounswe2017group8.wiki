@@ -15,6 +15,6 @@
 
 * [Meeting-1](https://github.com/bounswe/bounswe2017group8/wiki/Meeting-1-(12.02.2017))
 
-### Researches
+### Projects
 
 * [API](https://github.com/bounswe/bounswe2017group8/wiki/API-Research)
