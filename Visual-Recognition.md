@@ -4,7 +4,7 @@ Visual Recognition is an extension of the Watson API that can be used to obtain 
 
 ### Image Classification
 
-The most basic operation that can be done using this API is to use it to classify an image using the default classifiers of the Watson API. This API can be reached by using ````GET /v3/classify```` request for classifying an image with a URL or using ````POST /v3/classify```` request for classifying an image by uploading it to the server. 
+The most basic operation that can be done via this API is to classify an image using the default classifier of the Watson API. This API can be reached by a ````GET /v3/classify```` request for classifying an image using a URL or by a ````POST /v3/classify```` request for classifying an image from a local directory. 
 
 A curl command for sending a GET request along with an image URL has the following structure:
 
@@ -19,7 +19,7 @@ curl -X POST -F "images_file=@{image_path}" "https://gateway-a.watsonplatform.ne
 
 Here is an example image that can be given as an input to the image classifier: 
 
-![Meerkats](https://upload.wikimedia.org/wikipedia/commons/3/36/Meerkat_Calgary_zoo.jpg "Meerkat")
+![Meerkats](https://github.com/rvarol/IBM_Watson/blob/master/images/animals/meerkat.jpg "Meerkat")
 
 The resulting JSON response for this image is as follows:
 
@@ -63,15 +63,14 @@ The resulting JSON response for this image is as follows:
                     "name": "default"
                 }
             ],
-            "resolved_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Meerkat_Calgary_zoo.jpg",
-            "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Meerkat_Calgary_zoo.jpg"
+            "image": "meerkat.jpg"
         }
     ],
     "images_processed": 1
 }
 ````
 
-As can be understood from this example, the classifier correctly understands the content of the image with a relatively high confidence score.
+As can be understood from this example, the default classifier correctly understands the content of the image with a relatively high confidence score.
 
 ### Face Detection
 
@@ -88,9 +87,9 @@ A curl command for sending a POST request along with a local image has the follo
 ````python
 curl -X POST -F "images_file=@{image_path}" "https://gateway-a.watsonplatform.net/visual-recognition/api/v3/detect_faces?api_key={api-key}&version=2016-05-20"
 ````
-Here is an example input image that can be given to the face detection tool:
+Here is an example image that can be given as input to the face detection tool:
 
-<img src="https://citelighter-cards.s3.amazonaws.com/p1781n464flfk1v72o391s101lh40_16128.jpg" alt="Noam Chomsky" width="480">
+<img src="https://github.com/rvarol/IBM_Watson/blob/master/images/people/chomsky.jpg" alt="Noam Chomsky" width="480">
 
 The resulting JSON response is as follows:
 
@@ -133,9 +132,9 @@ intellectuals of our time.
 
 ### Custom Classifiers
 
-The default classifier is usually able to detect if a robot is present in an image we give as an input. But we might not be content with such a broad specification. We might want the classifier to be able to determine the specific robot model in our image. Unfortunately, this is not possible if we use the default classifier IBM provides us. This is when training our custom classifier would prove useful.
+Let us say that we want to build a program to identify different robots in given images. The default classifier is usually able to detect if a robot is present in an image we give as an input. But we might not be content with such a broad specification. We might want the classifier to be able to determine the specific robot model in our image. Unfortunately, this is not possible if we use the default classifier IBM provides us. This is when training our custom classifier would prove useful.
 
-Let us assume there are 4 different robot models we are interested in and we  would like to be able to tell them apart. The robot models are: Baxter, Asimo, R2D2 and Naobot. We can gather some images from the Internet and create a data set. Some example images are as follows (to access the complete data set used in this example click [here](https://github.com/rvarol/IBM_Watson/tree/master/images/robots)):
+Let us assume there are 4 different robot models we are interested in and we would like to be able to tell them apart. The robot models are: Baxter, Asimo, R2D2 and Naobot. We can gather some images from the Internet and create a data set. Some example images are as follows (to access the complete data set used in this example click [here](https://github.com/rvarol/IBM_Watson/tree/master/images/robots)):
 
 **Baxter:**
 
@@ -161,7 +160,7 @@ We can use the following curl command to train a classifier using our example da
 curl -X POST -F "baxter_positive_examples=@baxter_positive_examples.zip" -F "asimo_positive_examples=@asimo_positive_examples.zip" -F "r2d2_positive_examples=@r2d2_positive_examples.zip" -F "naobot_positive_examples=@naobot_positive_examples.zip" -F "name=robots" "https://gateway-a.watsonplatform.net/visual-recognition/api/v3/classifiers?api_key={api_key}&version=2016-05-20"
 ````
 
-The ````name```` parameters specifies the name we would like to give to our classifier. This request will be responded with a JSON data similar to the following:
+The ````name```` parameters specifies the name we would like to give to our classifier. This request will be responded with a JSON object similar to the following:
 
 ````json
 {
@@ -183,7 +182,7 @@ We want to note the classifier ID somewhere as we will need to use it when we wa
 
 <img src="https://github.com/rvarol/IBM_Watson/blob/master/images/robots/robottest01.jpg" alt="ASIMO Test Image" height="360">
 
-As response we get the following JSON code:
+As response we get the following JSON object:
 
 ````python
 {
@@ -213,7 +212,7 @@ As response we get the following JSON code:
 }
 ````
 
-Our custom classifier has successfully identified the robot in out test image. From this example we can see that even with such a scarce data set as we have used in this example, we can still train a reasonable classifier to identify different models of robots. With more data, this API can be used for very interesting applications.
+Our custom classifier has successfully identified the robot in our test image. From this example we can see that even with such a scarce data set as we have used in this example, we can still train a reasonable classifier to identify different models of robots. With more data, this API can be used for very interesting applications.
 
 ### Further Exploration
 
