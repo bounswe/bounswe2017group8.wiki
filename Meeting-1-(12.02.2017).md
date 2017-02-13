@@ -14,7 +14,7 @@
 
 ### Before the meeting
 
-Telegram group was created.
+A group on Telegram application was created.
 
 Everybody was motivated to choose his/her favourite APIs.
 
@@ -32,3 +32,9 @@ APIs Canditates which were evaluated during the meeting:
 Ozan Kınasakal has received vote of confidence as our group communicator.
 
 Doodle survey was created for choosing the weekly regular meeting time.
+
+Outcomes
+
+It is decided to use issues part actively to distribute tasks and to follow easily which task is assigned to whom with which deadline.
+
+Everybody is going to write his/her research area about IBM Watson to [the related issue](https://github.com/bounswe/bounswe2017group8/issues/5).
