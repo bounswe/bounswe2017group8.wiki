@@ -7,7 +7,7 @@
 * Harun Zengin
 * [Onur Kalınağaç](https://github.com/bounswe/bounswe2017group8/wiki/Onur-Kal%C4%B1na%C4%9Fa%C3%A7)
 * [Ozan Kınasakal](https://github.com/bounswe/bounswe2017group8/wiki/Ozan-K%C4%B1nasakal)
-* Pınar Baki
+* [Pınar Baki](https://github.com/bounswe/bounswe2017group8/wiki/P%C4%B1nar-Baki)
 * [Rahmetullah Varol](https://github.com/bounswe/bounswe2017group8/wiki/Rahmetullah-Varol)
 * [Utku Bozdoğan](https://github.com/bounswe/bounswe2017group8/wiki/Utku-Bozdo%C4%9Fan)
 
