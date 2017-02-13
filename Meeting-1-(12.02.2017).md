@@ -23,7 +23,7 @@ Small attempts were made to select a regular meeting time , but failed.
 
 ##What we have discussed?
 
-APIs Canditates which were evaluated during the meeting:
+API Canditates for the research which were evaluated during the meeting:
 - IBM Watson (This one was selected.)
 - Amazon Alexa
 - Spotify
