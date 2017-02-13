@@ -26,7 +26,9 @@ The analysis strength is based on the number of words needed to get statisticall
 
 The full personality scoreboard features all the trait values produced by the service analysis, allowing a granular view of the personality that will let you explore each individual aspect of the personality, with the possibility of a more complex analysis. These traits are grouped into the three kind of personality insights provided by the service: Personality, Consumer Needs and Values. Each trait value is a percentile score which compares the individual to a broader population.
 
-##Sources
-
 ![](https://developer.ibm.com/watson/wp-content/uploads/sites/19/2016/01/box-image5.png)
 
+
+##Sources
+
+https://www.ibm.com/watson/developercloud/personality-insights.html
