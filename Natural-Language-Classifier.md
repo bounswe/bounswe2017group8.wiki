@@ -60,3 +60,8 @@ And resulting JSON response:
 }
 
 ````
+
+### Sources
+
+[Natural Language Processing](https://en.wikipedia.org/wiki/Natural_language_processing)
+[Natural Language Classifier Referance](https://www.ibm.com/watson/developercloud/doc/natural-language-classifier/)
