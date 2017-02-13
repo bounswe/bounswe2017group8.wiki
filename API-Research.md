@@ -6,11 +6,11 @@ APIs are consistent way of communicating between two systems with given set of r
 
 Our research will focus on IBM Watson APIs:
 
-AlchemyAPI
-Conversation
-Language Translator
-Natural Language Classifier
-Personality Insights
-Text to Speech
-Tone Analyzer
-[Visual Recognition](https://github.com/bounswe/bounswe2017group8/wiki/Visual-Recognition)
+* AlchemyAPI
+* Conversation
+* Language Translator
+* Natural Language Classifier
+* Personality Insights
+* Text to Speech
+* Tone Analyzer
+* [Visual Recognition](https://github.com/bounswe/bounswe2017group8/wiki/Visual-Recognition)
