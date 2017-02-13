@@ -1,5 +1,3 @@
-## Visual Recognition
-
 Visual Recognition is an extension of the Watson API that can be used to obtain information about the contents of an image. It can be used for image classification, object recognition, face detection and recognition and similar image analysis operations.
 
 ### Image Classification
