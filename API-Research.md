@@ -8,7 +8,7 @@ Our research will focus on IBM Watson APIs:
 
 * [AlchemyAPI](https://github.com/bounswe/bounswe2017group8/wiki/AlchemyAPI)
 * [Conversation](https://github.com/bounswe/bounswe2017group8/wiki/Conversation)
-* Language Translator
+* [Language Translator](https://github.com/bounswe/bounswe2017group8/wiki/Language-Translator)
 * [Natural Language Classifier](https://github.com/bounswe/bounswe2017group8/wiki/Natural-Language-Classifier)
 * [Personality Insights](https://github.com/bounswe/bounswe2017group8/wiki/Personality-Insights)
 * [Text to Speech](https://github.com/bounswe/bounswe2017group8/wiki/Text-to-Speech)
