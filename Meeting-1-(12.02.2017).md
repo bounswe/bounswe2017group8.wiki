@@ -1,4 +1,4 @@
-**Location:** BM Lounge
+**Location:** BM Lounge    
 **Time:** Sun Feb 12 2017 15:00-16:00
 
 ### Participants:
