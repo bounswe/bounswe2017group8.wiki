@@ -28,7 +28,7 @@ The JSON response (output) of the API will then be as following:
       "character_count": 155
      }
 
-The API translates the input and gives the according translation in an array object called translations. It also returns the word count and character count in the input, since this will be the pricing of the service.
+The API translates the input and gives the according translation in an array object called translations. It also returns the word count and character count of the input, since this will be the pricing of the service.
 
 ### Sources ###
 * [IBM Watson Language Translator](https://www.ibm.com/watson/developercloud/language-translator.html)
