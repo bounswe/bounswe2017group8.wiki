@@ -3,7 +3,7 @@
 * Alpertunga Ertin
 * [Ahmet Buğrahan Taşdan](https://github.com/bounswe/bounswe2017group8/wiki/Ahmet-Bu%C4%9Frahan-Ta%C5%9Fdan)
 * [Burak Sofu](https://github.com/bounswe/bounswe2017group8/wiki/Burak-Sofu)
-* Halil Ozan Akgül
+* [Halil Ozan Akgül](https://github.com/bounswe/bounswe2017group8/wiki/Halil-Ozan-Akg%C3%BCl)
 * Harun Zengin
 * [Onur Kalınağaç](https://github.com/bounswe/bounswe2017group8/wiki/Onur-Kal%C4%B1na%C4%9Fa%C3%A7)
 * [Ozan Kınasakal](https://github.com/bounswe/bounswe2017group8/wiki/Ozan-K%C4%B1nasakal)
