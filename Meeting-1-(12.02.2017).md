@@ -1,7 +1,7 @@
-Location: BM Lounge
-Time: Sun Feb 12 2017 15:00-16:00
+**Location:** BM Lounge
+**Time:** Sun Feb 12 2017 15:00-16:00
 
-Participants:
+### Participants:
 *  Alper Tunga
 *  Burak Sofu
 *  Halil Ozan Akgül
@@ -11,7 +11,7 @@ Participants:
 ** Rahmetullah Varol
 *  Utku Bozdoğan
 
-What we have talked about?
+### What we have talked about?
 
 APIs Canditates which were evaluated during the meeting:
 - IBM Watson (This one was selected.)
