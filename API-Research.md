@@ -14,3 +14,4 @@ Our research will focus on IBM Watson APIs:
 * Text to Speech
 * Tone Analyzer
 * [Visual Recognition](https://github.com/bounswe/bounswe2017group8/wiki/Visual-Recognition)
+* Speech to Text
