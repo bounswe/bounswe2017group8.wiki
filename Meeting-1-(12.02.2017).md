@@ -15,7 +15,9 @@
 ### Pre-meeting
 
 Telegram group was created.
+
 Everybody was motivated to choose his/her favourite APIs.
+
 Small attempts were made to select a regular meeting time , but failed.
 
 
