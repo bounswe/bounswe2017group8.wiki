@@ -14,4 +14,4 @@ It can only analyze English text.
 
 Write some lyrics from a song or a random sentence and see if it works well enough -->  **[Tone Analyzer Demo](https://tone-analyzer-demo.mybluemix.net/)**
 
-** **Source:** http://www.ibm.com/watson/developercloud/doc/tone-analyzer/index.html
+**Source:** http://www.ibm.com/watson/developercloud/doc/tone-analyzer/index.html
