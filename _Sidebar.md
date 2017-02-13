@@ -5,7 +5,7 @@
 * [Burak Sofu](https://github.com/bounswe/bounswe2017group8/wiki/Burak-Sofu)
 * Halil Ozan Akgül
 * Harun Zengin
-* Onur Kalınağaç
+* [Onur Kalınağaç](https://github.com/bounswe/bounswe2017group8/wiki/Onur-Kal%C4%B1na%C4%9Fa%C3%A7)
 * [Ozan Kınasakal](https://github.com/bounswe/bounswe2017group8/wiki/Ozan-K%C4%B1nasakal)
 * Pınar Baki
 * [Rahmetullah Varol](https://github.com/bounswe/bounswe2017group8/wiki/Rahmetullah-Varol)
