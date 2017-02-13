@@ -35,7 +35,7 @@ Intended uses of Text to Speech are
 * Reading-based education tools
 * Mobile applications
 
-I imagine it can also be useful while learning a new language since it uses the correct cadence, intonation and pronunciation.
+I imagine it could also be useful while learning a new language since it uses the correct cadence, intonation and pronunciation.
 
 # How to use
 
