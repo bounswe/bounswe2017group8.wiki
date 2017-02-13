@@ -21,7 +21,7 @@ Everybody was motivated to choose his/her favourite APIs.
 Small attempts were made to select a regular meeting time , but failed.
 
 
-###What we have discussed?
+##What we have discussed?
 
 APIs Canditates which were evaluated during the meeting:
 - IBM Watson (This one was selected.)
@@ -33,7 +33,7 @@ Ozan Kınasakal has received vote of confidence as our group communicator.
 
 Doodle survey was created for choosing the weekly regular meeting time.
 
-### Outcomes
+# Outcomes
 
 It is decided to use issues part actively to distribute tasks and to follow easily which task is assigned to whom with which deadline.
 
