@@ -1,4 +1,4 @@
-    ## What is AlchemyAPI
+## What is AlchemyAPI
 AlchemyAPI is a collection of services that help you analyse and derive semantic information from a text.  
 It analyses things such as
 * Author
