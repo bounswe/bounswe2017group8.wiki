@@ -135,7 +135,7 @@ intellectuals of our time.
 
 The default classifier is usually able to detect if a robot is present in an image we give as an input. But we might not be content with such a broad specification. We might want the classifier to be able to determine the specific robot model in our image. Unfortunately, this is not possible if we use the default classifier IBM provides us. This is when training our custom classifier would prove useful.
 
-Let us assume there are 4 different robot models we are interested in and we  would like to be able to tell them apart. The robot models are; Baxter, Asimo, R2D2 and Naobot. We may gather some images from the Internet and create a data set. Some example images may be as follows (to access the complete data set used in this example click [here](https://github.com/rvarol/IBM_Watson/tree/master/images/robots)):
+Let us assume there are 4 different robot models we are interested in and we  would like to be able to tell them apart. The robot models are: Baxter, Asimo, R2D2 and Naobot. We can gather some images from the Internet and create a data set. Some example images are as follows (to access the complete data set used in this example click [here](https://github.com/rvarol/IBM_Watson/tree/master/images/robots)):
 
 **Baxter:**
 
@@ -213,4 +213,17 @@ As response we get the following JSON code:
 }
 ````
 
-Our custom classifier have successfully identified the robot in out test image. From this example we can see that even with such a scarce data set as we have used in this example, we can still train a reasonable classifier to identify different models of robots. With more data, this API can be used for very interesting applications.
+Our custom classifier has successfully identified the robot in out test image. From this example we can see that even with such a scarce data set as we have used in this example, we can still train a reasonable classifier to identify different models of robots. With more data, this API can be used for very interesting applications.
+
+### Further Exploration
+
+Here are some external links you can use to learn more about this API.
+
+* [Visual Recognition Service Documentation](https://www.ibm.com/watson/developercloud/doc/visual-recognition/)
+* [Visual Recognition API Reference](https://www.ibm.com/watson/developercloud/visual-recognition/api/v3/)
+* [Visual Recognition Demos](https://visual-recognition-demo.mybluemix.net/)
+* [Custom Image Classifier with Visual Recognition (Youtube)](https://www.youtube.com/watch?v=vnWblT50w1Y)
+
+### Sources
+
+* [Visual Recognition API Reference](https://www.ibm.com/watson/developercloud/visual-recognition/api/v3/)
