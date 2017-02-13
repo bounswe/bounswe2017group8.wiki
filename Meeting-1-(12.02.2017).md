@@ -2,14 +2,14 @@ Location: BM Lounge
 Time: Sun Feb 12 2017 15:00-16:00
 
 Participants:
-* * Alper Tunga
-* * Burak Sofu
-* * Halil Ozan Akgül
-* * Onur Kalınağaç
-* * Ozan Kınasakal
-* * Pınar Baki
-* * Rahmetullah Varol
-* * Utku Bozdoğan
+*  Alper Tunga
+*  Burak Sofu
+*  Halil Ozan Akgül
+*  Onur Kalınağaç
+*  Ozan Kınasakal
+*  Pınar Baki
+** Rahmetullah Varol
+*  Utku Bozdoğan
 
 What we have talked about?
 
