@@ -8,11 +8,11 @@
 *  Onur Kalınağaç
 *  Ozan Kınasakal
 *  Pınar Baki
-** Rahmetullah Varol
+* Rahmetullah Varol
 *  Utku Bozdoğan
 
 
-### Pre-meeting
+### Before the meeting
 
 Telegram group was created.
 
@@ -21,7 +21,7 @@ Everybody was motivated to choose his/her favourite APIs.
 Small attempts were made to select a regular meeting time , but failed.
 
 
-### What we have talked about?
+###Meeting Notes
 
 APIs Canditates which were evaluated during the meeting:
 - IBM Watson (This one was selected.)
