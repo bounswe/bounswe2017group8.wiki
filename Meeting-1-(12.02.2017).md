@@ -14,7 +14,7 @@ Participants:
 What we have talked about?
 
 APIs Canditates which were evaluated during the meeting:
-- IBM Watson (Winner)
+- IBM Watson (This one was selected.)
 - Amazon Alexa
 - Spotify
 - Twitter 
