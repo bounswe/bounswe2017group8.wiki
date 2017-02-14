@@ -12,7 +12,7 @@ Our research will focus on IBM Watson APIs:
 * [Natural Language Classifier](https://github.com/bounswe/bounswe2017group8/wiki/Natural-Language-Classifier)
 * [Personality Insights](https://github.com/bounswe/bounswe2017group8/wiki/Personality-Insights)
 * [Text to Speech](https://github.com/bounswe/bounswe2017group8/wiki/Text-to-Speech)
-* Tone Analyzer
+* [Tone Analyzer](https://github.com/bounswe/bounswe2017group8/wiki/Tone-Analyzer)
 * [Visual Recognition](https://github.com/bounswe/bounswe2017group8/wiki/Visual-Recognition)
 * [Speech to Text](https://github.com/bounswe/bounswe2017group8/wiki/Speech-to-Text)
 * [Discovery](https://github.com/bounswe/bounswe2017group8/wiki/Discovery)
