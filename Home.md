@@ -14,4 +14,5 @@ Welcome to the bounswe2017group8 wiki!
 
 ## Projects
 
-[API Research](https://github.com/bounswe/bounswe2017group8/wiki/API-Research)
+* [API Research](https://github.com/bounswe/bounswe2017group8/wiki/API-Research)
+* [Concerts](https://github.com/bounswe/bounswe2017group8/wiki/Requirements)
