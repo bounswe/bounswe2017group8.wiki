@@ -37,9 +37,10 @@
 * <b>1.3.2.</b> Users shall be able to provide additional information using semantic tags<br/>
 * <b>1.3.3.</b> Users shall be able mark a concert as "attended" or "will attend"<br/>
 * <b>1.3.4.</b> Users shall be able to see how many people have marked the concert as "attended" or "will attend"<br/>
-* <b>1.3.5.</b> Users shall be able to add comments to the concert pages<br/>
-* <b>1.3.6.</b> Users shall be able to rate other users' comments<br/>
+* <b>1.3.5.</b> The attendees shall be able to add comments to the concert pages<br/>
+* <b>1.3.6.</b> The attendees shall be able to rate other users' comments<br/>
 * <b>1.3.7.</b> Comments with higher ratings shall be shown above those that have lower ratings<br/>
+* <b>1.3.8.</b> The attendees of a concert shall be able to rate it.<br/>
 
 ### 1.4. Searching
 
