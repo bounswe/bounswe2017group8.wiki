@@ -1,0 +1,83 @@
+# 1. Functional Requirements
+
+### 1.1. Registration
+
+
+* <b>1.1.1.</b> New visitor shall be able to sign-up using a valid username, password and email address<br/>
+* <b>1.1.2.</b> There shall not be any payment for registration<br/>
+* <b>1.1.3.</b> Non-users shall be able to search and view the concert pages including the user comments<br/>
+* <b>1.1.4.</b> Non-users shall not be able comment, rate comments or view user profiles<br/>
+* <b>1.1.5.</b> Users shall be able to reset their passwords by receiving an email with the reset link<br/>
+* <b>1.1.6.</b> Users shall be able to login using their usernames and passwords or their emails and password<br/>
+* <b>1.1.7.</b> Users shall be able to temporarily suspend their account<br/>
+    * <b>1.1.7.1.</b> Users shall provide their password if they want to suspend their account<br/>
+* <b>1.1.8.</b> Users shall be able to permanently delete their account<br/>
+    * <b>1.1.8.1.</b> Users shall provide their password if they want to delete their account<br/>
+    * <b>1.1.8.2.</b> Users shall also confirm their intent through email<br/>
+
+### 1.2. User Profiles
+
+* <b>1.2.1.</b> Users shall be able to provide their personal information in their profiles including their name,
+	email address, country, city, music interests<br/>
+    * <b>1.2.1.1.</b> Users shall be able to show or hide any of their personal information<br/>
+* <b>1.2.2.</b> Users shall be able to provide a profile picture<br/>
+    * <b>1.2.2.1.</b> Following formats shall be accepted: JPG, PNG, BMP, TIFF<br/>
+    * <b>1.2.2.2.</b> If the provided profile picture exceeds 200 pixels in any dimension, it will be resized such that 
+	the it doesn't exceed 200 pixels in any dimension<br/>
+* <b>1.2.3.</b> Users shall be able to display the concerts they have attended or will attend in their profile<br/>
+* <b>1.2.4.</b> Users shall be able to follow other users<br/>
+    * <b>1.2.4.1.</b> Following other users shall be based on an approval system, in which a follow request shall be
+	sent to the user to be followed<br/>
+    * <b>1.2.4.2.</b> Users shall receive notifications for the concerts the people they follow will attend to<br/>
+
+### 1.3. Concert Pages
+
+* <b>1.3.1.</b> Users shall be able to create concert pages by providing information about the performing artist, 
+	location and date.<br/>
+* <b>1.3.2.</b> Users shall be able to provide additional information using semantic tags<br/>
+* <b>1.3.3.</b> Users shall be able mark a concert as "attended" or "will attend"<br/>
+* <b>1.3.4.</b> Users shall be able to see how many people have marked the concert as "attended" or "will attend"<br/>
+* <b>1.3.5.</b> Users shall be able to add comments to the concert pages<br/>
+* <b>1.3.6.</b> Users shall be able to rate other users' comments<br/>
+* <b>1.3.7.</b> Comments with higher ratings shall be shown above those that have lower ratings<br/>
+
+### 1.4. Searching
+
+* <b>1.4.1.</b> Users shall be able to search for concerts by their artists, locations, dates and other features<br/>
+* <b>1.4.2.</b> Users shall be able to search for other users by their usernames, names, email addresses and other
+	features<br/>
+* <b>1.4.3.</b> Users shall be able to semantically search through concert in order to find concert to their liking
+	without specifying definite artists, locations dates etc.<br/>
+* <b>1.4.4.</b> Users shall be able to do location based search in order to find concerts<br/>
+
+### 1.5. Recommendation
+
+* <b>1.5.1.</b> Users shall have a recommendations panel in their home page which will display the recommended
+	concerts for the user<br/>
+    * <b>1.5.1.1.</b> The recommended concerts shall be chosen based on several criteria including: concert history,
+	followed users, musical interests, favorite bands<br/>
+    * <b>1.5.1.2.</b> Users shall receive semantic tag based recommendations such as the concerts that have similar 
+	semantic tags to the concerts that the user has attended to in the past<br/>
+
+## 2. Nonfunctional Requirements
+
+### 2.1. Privacy related requirements
+
+* <b>2.1.1.</b> Any personal information a user chooses not to share shall never be shown to any other user<br/>
+
+### 2.2. Portability related requirements
+
+* <b>2.2.1.</b> The website shall support all the major browser including: Firefox, Chrome, Edge, Internet Explorer,
+	Safari and Opera<br/>
+* <b>2.2.2.</b> The website shall have support mobile devices with a flexible design suitable for different screen sizes<br/>
+* <b>2.2.3.</b> The Android application shall support all Android version higher than [x]<br/>
+
+### 2.3. User friendliness related requirements
+
+* <b>2.3.1.</b> In their homepage users shall be able to see the concerts recommended for them, search for concerts,
+	see the concerts the people they follow will attend
+
+### 2.4. Security and reliability related requirements
+
+* <b>2.4.1.</b> User passwords shall be archived in the database in a hashed and crypted manner<br/>
+* <b>2.4.2.</b> An offline backup of the database shall be maintained and updated every week<br/>
