@@ -14,6 +14,7 @@
 ### Meeting Notes
 
 * [Meeting-1](https://github.com/bounswe/bounswe2017group8/wiki/Meeting-1-(12.02.2017))
+* [Meeting-2](https://github.com/bounswe/bounswe2017group8/wiki/Meeting-2-(17.02.2017))
 
 ### Projects
 
