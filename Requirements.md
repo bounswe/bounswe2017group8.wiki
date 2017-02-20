@@ -4,7 +4,7 @@
 
 
 * <b>1.1.1.</b> New visitor shall be able to sign-up using a valid username, password and email address<br/>
-    * <b>1.1.1.1.</b> New visitor shall be also to able to sign up with his social media account.
+    * <b>1.1.1.1.</b> New visitor shall also be to able to sign up with his social media account.
 * <b>1.1.2.</b> There shall not be any payment for registration<br/>
 * <b>1.1.3.</b> Non-users shall be able to search and view the concert pages including the user comments<br/>
 * <b>1.1.4.</b> Non-users shall not be able comment, rate comments or view user profiles<br/>
