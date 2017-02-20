@@ -29,6 +29,13 @@
     * <b>1.2.4.1.</b> Following other users shall be based on an approval system, in which a follow request shall be
 	sent to the user to be followed<br/>
     * <b>1.2.4.2.</b> Users shall receive notifications for the concerts the people they follow will attend to<br/>
+* <b>1.2.5.</b> Users shall be able to save their favorite concerts to a "Favorites" list. (?)<br/>
+* <b>1.2.6.</b>Users shall be able to share comments or favorite concerts to their social networking profiles such as Facebook, Twitter, Google+, etc. (?)<br/>
+* <b>1.2.7.</b>Users shall be able to edit personal details including username, name, e-mail, password(?)<br/>
+* <b>1.2.8.</b>Users shall be able to save past concerts to a "Concerts Diary" list.  (?)<br/>
+* <b>1.2.8.</b>Users shall be able to save concerts that they will attend to a "Concerts Wishlist" list.  (?)<br/>
+
+
 
 ### 1.3. Concert Pages
 
