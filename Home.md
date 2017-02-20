@@ -12,6 +12,8 @@ Welcome to the bounswe2017group8 wiki!
 * [Rahmetullah Varol](https://github.com/bounswe/bounswe2017group8/wiki/Rahmetullah-Varol)
 * [Utku Bozdoğan](https://github.com/bounswe/bounswe2017group8/wiki/Utku-Bozdo%C4%9Fan)
 
+### [Our communication plan](https://github.com/bounswe/bounswe2017group8/wiki/Communication-Plan)
+
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group8/wiki/API-Research)
