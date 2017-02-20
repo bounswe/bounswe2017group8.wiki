@@ -74,23 +74,27 @@
 
 ## 2. Nonfunctional Requirements
 
-### 2.1. Privacy related requirements
+### 2.1. Privacy
 
+* <b>2.1.2.</b> Users shall be able to determine what information to share with other users in a very detailed manner.</br>
+* <b>2.1.3.</b> Users shall be reminded to review their information sharing options as soon as they register to the system.</br>
 * <b>2.1.1.</b> Any personal information a user chooses not to share shall never be shown to any other user<br/>
 
-### 2.2. Portability related requirements
+### 2.2. Portability
 
 * <b>2.2.1.</b> The website shall support all the major browser including: Firefox, Chrome, Edge, Internet Explorer,
 	Safari and Opera<br/>
-* <b>2.2.2.</b> The website shall have support mobile devices with a flexible design suitable for different screen sizes<br/>
-* <b>2.2.3.</b> The Android application shall support all Android version higher than [x]<br/>
+* <b>2.2.2.</b> The website shall support mobile devices with a flexible design suitable for different screen sizes<br/>
+* <b>2.2.3.</b> The Android application shall support all Android versions higher than 4.1.0.<br/>
 
-### 2.3. User friendliness related requirements
+### 2.3. User Friendliness
 
 * <b>2.3.1.</b> In their homepage users shall be able to see the concerts recommended for them, search for concerts,
 	see the concerts the people they follow will attend
+* <b>2.3.2.</b> Users shall receive no emails from the service, other than account related critical emails (account 
+	activation, lost password etc.), unless they explicitly request to do so.<br/>
 
-### 2.4. Security and reliability related requirements
+### 2.4. Security and Reliability
 
 * <b>2.4.1.</b> User passwords shall be archived in the database in a hashed and crypted manner<br/>
 * <b>2.4.2.</b> An offline backup of the database shall be maintained and updated every week<br/>
