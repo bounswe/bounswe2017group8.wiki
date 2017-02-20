@@ -4,12 +4,13 @@
 
 
 * <b>1.1.1.</b> New visitor shall be able to sign-up using a valid username, password and email address<br/>
-    * <b>1.1.1.1.</b> New visitor shall also be able to sign up with his social media account.
+    * <b>1.1.1.1.</b> New visitor shall also be able to sign up with his social media account.<br/>
 * <b>1.1.2.</b> There shall not be any payment for registration<br/>
 * <b>1.1.3.</b> Non-users shall be able to search and view the concert pages including the user comments<br/>
 * <b>1.1.4.</b> Non-users shall not be able comment, rate comments or view user profiles<br/>
 * <b>1.1.5.</b> Users shall be able to reset their passwords by receiving an email with the reset link<br/>
 * <b>1.1.6.</b> Users shall be able to login using their usernames and passwords or their emails and password<br/>
+    * <b>1.1.6.1.</b> Users shall be able to login using their social media accounts.<br/>
 * <b>1.1.7.</b> Users shall be able to temporarily suspend their account<br/>
     * <b>1.1.7.1.</b> Users shall provide their password if they want to suspend their account<br/>
 * <b>1.1.8.</b> Users shall be able to permanently delete their account<br/>
