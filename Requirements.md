@@ -20,7 +20,7 @@
 ### 1.2. User Profiles
 
 * <b>1.2.1.</b> Users shall be able to provide their personal information in their profiles including their name,
-	email address, country, city, music interests<br/>
+	email address, country, city, music interests, age, gender<br/>
     * <b>1.2.1.1.</b> Users shall be able to show or hide any of their personal information<br/>
 * <b>1.2.2.</b> Users shall be able to provide a profile picture<br/>
     * <b>1.2.2.1.</b> Following formats shall be accepted: JPG, PNG, BMP, TIFF<br/>
@@ -29,13 +29,17 @@
 * <b>1.2.3.</b> Users shall be able to display the concerts they have attended or will attend in their profile<br/>
 * <b>1.2.4.</b> Users shall be able to follow other users<br/>
     * <b>1.2.4.1.</b> Following other users shall be based on an approval system, in which a follow request shall be
-	sent to the user to be followed<br/>
+	sent to the user to be followed (?)<br/>
     * <b>1.2.4.2.</b> Users shall receive notifications for the concerts the people they follow will attend to<br/>
 * <b>1.2.5.</b> Users shall be able to save their favorite concerts to a "Favorites" list. (?)<br/>
 * <b>1.2.6.</b>Users shall be able to share comments or favorite concerts to their social networking profiles such as Facebook, Twitter, Google+, etc. (?)<br/>
 * <b>1.2.7.</b>Users shall be able to edit personal details including username, name, e-mail, password(?)<br/>
 * <b>1.2.8.</b>Users shall be able to save past concerts to a "Concerts Diary" list.  (?)<br/>
-* <b>1.2.8.</b>Users shall be able to save concerts that they will attend to a "Concerts Wishlist" list.  (?)<br/>
+* <b>1.2.9.</b>Users shall be able to save concerts that they will attend to a "Concerts Wishlist" list.  (?)<br/>
+* <b>1.2.10.</b>Users shall be able to follow an artist or a venue to get notificated all related concerts. (?)<br/>
+* <b>1.2.11.</b>Users shall be able to send messages to other users (?)<br/>
+* <b>1.2.12.</b>Users shall be able to invite other users to a concert. (?)<br/>
+* <b>1.2.13.</b>Users shall be able show if they are currently at a concert in their profile. (?)<br/>
 
 
 
