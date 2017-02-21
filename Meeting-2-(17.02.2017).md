@@ -39,7 +39,7 @@
 * The next meeting will be Friday(24.02.2017) 12.00-13.00 at BM Lounge 
 *  Functional requirements are divided into six groups. 
     - **Registration** part is assigned to Harun
-    - **User** part is assigned to Pınar
+    - **User** part is assigned to Pınar and Ozan A.
     - **Concert Page** part is assigned to Onur and Ozan K.
     - **Search** part is assigned to Burak
     - **Recommendation** part is assigned to Buğrahan
