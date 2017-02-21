@@ -52,13 +52,13 @@
 * <b>1.3.4.</b> Users shall be able mark a concert as "attended" or "will attend."<br/>
 * <b>1.3.5.</b> Users shall be able to see how many people have marked the concert as "attended" or "will attend".<br/>
 * <b>1.3.6.</b> The attendees shall be able to add comments to the concert pages.<br/>
-* <b>1.3.7.</b> The attendees shall be able to rate other users' comments.<br/>
+* <b>1.3.7.</b> The attendees shall be able to rate other users' comments up or down.<br/>
 * <b>1.3.8.</b> Comments with higher ratings shall be shown above those that have lower ratings.<br/>
-* <b>1.3.9.</b> The attendees of a concert shall be able to rate the concert.<br/>
+* <b>1.3.9.</b> The attendees of a concert shall be able to rate the concert(before or after the concert?).<br/>
 * <b>1.3.10.</b> Different pages shall be able to be created for the same event. (Events do not need to be unique.) (?)<br/>
 * <b>1.3.11.</b> Only the user who created the concert page shall be able to edit the concert information. (?)<br/>
 * <b>1.3.12.</b> Users shall be able to cocreate a concert page. (?)<br/>
-* <b>1.3.13.</b>  A concert may shall be able to be validated by admins or some other authorities. (?)<br/>
+* <b>1.3.13.</b> A concert shall be able to be validated by admins or some other authorities. (?)<br/>
 
 ### 1.4. Searching
 
