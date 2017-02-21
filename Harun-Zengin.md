@@ -2,7 +2,7 @@ Hi,
 
 I am an undergraduate student at Boğaziçi University, Istanbul. I started in 2012 and it is my eight semester in Boğaziçi.
 
-I have graduated from Antalya Yusuf Ziya Öner Science High School in 2008.
+I have graduated from Antalya Yusuf Ziya Öner Science High School in 2012.
 
 I didn't participated in a team project in programming yet. I also can't tell if I am an expert in a programming language, but am a quick learner. 
 
