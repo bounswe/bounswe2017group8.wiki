@@ -86,15 +86,14 @@
 ### 2.1. Privacy
 
 * <b>2.1.1.</b> Any personal information a user chooses not to share shall never be shown to any other user<br/>
-* <b>2.1.2.</b> Users shall be able to determine what information to share with other users in a very detailed manner.</br>
+* <b>2.1.2.</b> Users shall be able to determine what information to share with other users in a very detailed manner, such that every piece of information the user provides will have the option to be shared or not shared.</br>
 * <b>2.1.3.</b> Users shall be reminded to review their information sharing options as soon as they register to the system.</br>
 
 ### 2.2. Portability
 
 * <b>2.2.1.</b> The website shall support the following browsers: Firefox, Chrome, Edge, Internet Explorer,
 	Safari and Opera<br/>
-* <b>2.2.2.</b> The website shall support mobile devices with a flexible design suitable for different screen sizes<br/>
-* <b>2.2.3.</b> The Android application shall support all Android versions higher than 4.1.0.<br/>
+* <b>2.2.2.</b> The Android application shall support all Android versions higher than 4.1.0.<br/>
 
 ### 2.3. User Friendliness
 
@@ -103,6 +102,7 @@
 * <b>2.3.2.</b> Users shall receive no emails from the service, other than account related critical emails (account 
 	activation, lost password etc.), unless they explicitly request to do so.<br/>
 * <b>2.3.3.</b> Native language of the application shall be English, but users shall be able to choose between the available languages. **(?)** <br/>
+    * <b>2.3.3.1.</b> Available languages shall include English and Turkish.
 * <b>2.3.4.</b> There shall be a complete, unambiguous, structured user manual<br/>
 
 
@@ -113,6 +113,6 @@
 * <b>2.4.3.</b> The website and the application shall be available upon request by the users<br/>
 * <b>2.4.4.</b> Updates that users make shall be available in minimum time possible<br/>
 * <b>2.4.5.</b> The system shall have a low possibility of failure<br/>
-* <b>2.4.6.</b> In the event of a system failure, restart or recovery shall be possible quickly with minimum or no data corruption **(?)** <br/>
+* <b>2.4.6.</b> In the event of a failure, the system will be available again with no data loss under 6 hours.<br/><br/>
 * <b>2.4.7.</b> When under unexpectedly large workload, malicious or not, precautions shall be taken to prevent system failure and impact user access as little as possible **(?)** <br/>
 * <b>2.4.8.</b> Measures shall be taken to identify and disallow unauthorized access **(?)** <br/>
