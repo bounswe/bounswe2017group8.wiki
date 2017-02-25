@@ -23,3 +23,8 @@
 * [A Social Platform for Musical Concert-Goers](https://github.com/bounswe/bounswe2017group8/wiki/Concerts)
 * [Communication Plan](https://github.com/bounswe/bounswe2017group8/wiki/Communication-Plan)
 * [Requirements (Draft)] (https://github.com/bounswe/bounswe2017group8/wiki/Requirements) 
+
+### Mock-up
+
+* [Web Mock-up](https://github.com/bounswe/bounswe2017group8/wiki/Web-Mock-up)
+* [Android Mock-up](https://github.com/bounswe/bounswe2017group8/wiki/Android-Mock-up)
