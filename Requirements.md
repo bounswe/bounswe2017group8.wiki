@@ -1,4 +1,40 @@
-# 1. Functional Requirements
+# 1. Glossary
+
+<b>Non-user:</b> A person who is browsing the website but has not logged in with a valid account. This person has limited access to the content of the website.<br/>
+
+<b>User:</b> A person who has logged in with a valid account. This person has full access to the content of the website.
+
+<b>Valid username:</b> A unique username that is at least 5 characters and at most 16 characters long, starts with an English letter and only contains alpha-numeric characters, underscore and hyphen.<br/>
+
+<b>User profile:</b> A page exclusive to each registered user, which contains the information presented by that user.<br/>
+
+<b>Profile picture:</b> A picture that may be provided by the user, which will be shown in the user's profile and the comments he/she makes.<br/>
+
+<b>Concerts diary:</b> A list of concerts a user has attended in the past, that will be shwon in his/her profile.<br/>
+
+<b>Concerts wishlist:</b> A list of concert a user intends to attend, that will be shown in his/her profile.<br/>
+
+<b>Concert page:</b> A page, that can be created by any user, which contains information about a particular concert that will be held or that has been held.<br/>
+
+<b>Semantic tag:</b> A keyword that can be associated with concerts, which will help the system find similar concerts and create better search results and recommendations.<br/>
+
+<b>Comment:</b> A message by a registered user, that can be added to a concert page and rated by other registered users. The identity of the user is shown alongside the message.<br/>
+
+<b>Semantic search:</b> A search method that will allow users to search for concerts contextually without specifying exact information like locations, artists etc.<br/>
+
+<b>Location based search:</b> A search method that will allows users to find concerts which will be held in a specific area, like the city of Athens, district of Manhattan etc.<br/>
+
+<b>Simple search:</b> A search query that does not explicitly state filters to be included. The system may automatically associate some keywords with filters, such as associating the 'Sezen Aksu' keyword with artist filter.<br/>
+
+<b>Advanced search:</b> A search query made through the advanced search interface that explicitly states different filters like location, date or artists.<br/>
+
+<b>Concert history:</b> A list of concerts associated with each user, that includes the concerts in the past that the user has marked as attended.<br/>
+
+<b>Sharing options:</b> A set of options, configurable through the profile page, that states whether a piece of personal information is to be shown to the public or not.<br/>
+
+<b>Off-line backup:</b> A backup of the database that is kept in a physical storage medium inaccessible through Internet.<br/>
+
+# 2. Functional Requirements
 
 ### 1.1. Registration
 
