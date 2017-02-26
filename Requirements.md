@@ -36,122 +36,116 @@
 
 # 2. Functional Requirements
 
-### 1.1. Registration
+### 2.1. Registration
 
 
-* <b>1.1.1.</b> New visitor shall be able to sign-up using a valid username, password and email address<br/>
-    * <b>1.1.1.1.</b> New visitor shall also be able to sign up with his social media account.<br/>
-* <b>1.1.2.</b> There shall not be any payment for registration<br/>
-* <b>1.1.3.</b> Non-users shall be able to search and view the concert pages including the user comments<br/>
-* <b>1.1.4.</b> Non-users shall not be able comment, rate comments or view user profiles<br/>
-* <b>1.1.5.</b> Users shall be able to reset their passwords by receiving an email with the reset link<br/>
-* <b>1.1.6.</b> Users shall be able to login using their usernames and passwords or their emails and password<br/>
-    * <b>1.1.6.1.</b> Users shall be able to login using their social media accounts.<br/>
-* <b>1.1.7.</b> Users shall be able to temporarily suspend their account<br/>
-    * <b>1.1.7.1.</b> Users shall provide their password if they want to suspend their account<br/>
-* <b>1.1.8.</b> Users shall be able to permanently delete their account<br/>
-    * <b>1.1.8.1.</b> Users shall provide their password if they want to delete their account<br/>
-    * <b>1.1.8.2.</b> Users shall also confirm their intent through email<br/>
+* <b>2.1.1.</b> New visitor shall be able to sign-up using a valid username, password and email address<br/>
+    * <b>2.1.1.1.</b> New visitor shall also be able to sign up with his social media account.<br/>
+* <b>2.1.2.</b> There shall not be any payment for registration<br/>
+* <b>2.1.3.</b> Non-users shall be able to search and view the concert pages including the user comments<br/>
+* <b>2.1.4.</b> Non-users shall not be able comment, rate comments or view user profiles<br/>
+* <b>2.1.5.</b> Users shall be able to reset their passwords by receiving an email with the reset link<br/>
+* <b>2.1.6.</b> Users shall be able to login using their usernames and passwords or their emails and password<br/>
+    * <b>2.1.6.1.</b> Users shall be able to login using their social media accounts.<br/>
+* <b>2.1.7.</b> Users shall be able to temporarily suspend their account<br/>
+    * <b>2.1.7.1.</b> Users shall provide their password if they want to suspend their account<br/>
+* <b>2.1.8.</b> Users shall be able to permanently delete their account<br/>
+    * <b>2.1.8.1.</b> Users shall provide their password if they want to delete their account<br/>
+    * <b>2.1.8.2.</b> Users shall also confirm their intent through email<br/>
 
-### 1.2. User Profiles
+### 2.2. User Profiles
 
-* <b>1.2.1.</b> Users shall be able to provide their personal information in their profiles including their name,
+* <b>2.2.1.</b> Users shall be able to provide their personal information in their profiles including their name,
 	email address, country, city, music interests, age, gender<br/>
-    * <b>1.2.1.1.</b> Users shall be able to show or hide any of their personal information<br/>
-* <b>1.2.2.</b> Users shall be able to provide a profile picture<br/>
-    * <b>1.2.2.1.</b> Following formats shall be accepted: JPG, PNG, BMP, TIFF<br/>
-    * <b>1.2.2.2.</b> If the provided profile picture exceeds 200 pixels in any dimension, it will be resized such that 
+    * <b>2.2.1.1.</b> Users shall be able to show or hide any of their personal information<br/>
+* <b>2.2.2.</b> Users shall be able to provide a profile picture<br/>
+    * <b>2.2.2.1.</b> Following formats shall be accepted: JPG, PNG, BMP, TIFF<br/>
+    * <b>2.2.2.2.</b> If the provided profile picture exceeds 200 pixels in any dimension, it will be resized such that 
 	the it doesn't exceed 200 pixels in any dimension<br/>
-* <b>1.2.3.</b> Users shall be able to display the concerts they have attended or will attend in their profile<br/>
-* <b>1.2.4.</b> Users shall be able to follow other users<br/>
-    * <b>1.2.4.1.</b> Following other users shall be based on an approval system, in which a follow request shall be
+* <b>2.2.3.</b> Users shall be able to display the concerts they have attended or will attend in their profile<br/>
+* <b>2.2.4.</b> Users shall be able to follow other users<br/>
+    * <b>2.2.4.1.</b> Following other users shall be based on an approval system, in which a follow request shall be
 	sent to the user to be followed (?)<br/>
-    * <b>1.2.4.2.</b> Users shall receive notifications for the concerts the people they follow will attend to<br/>
-* <b>1.2.5.</b> Users shall be able to save their favorite concerts to a "Favorites" list. (?)<br/>
-* <b>1.2.6.</b>Users shall be able to share comments or favorite concerts to their social networking profiles such as Facebook, Twitter, Google+, etc. (?)<br/>
-* <b>1.2.7.</b>Users shall be able to edit personal details including username, name, e-mail, password(?)<br/>
-* <b>1.2.8.</b>Users shall be able to save past concerts to a "Concerts Diary" list.  (?)<br/>
-* <b>1.2.9.</b>Users shall be able to save concerts that they will attend to a "Concerts Wishlist" list.  (?)<br/>
-* <b>1.2.10.</b>Users shall be able to follow an artist or a venue to get notificated all related concerts. (?)<br/>
-* <b>1.2.11.</b>Users shall be able to send messages to other users (?)<br/>
-* <b>1.2.12.</b>Users shall be able to invite other users to a concert. (?)<br/>
-* <b>1.2.13.</b>Users shall be able show if they are currently at a concert in their profile. (?)<br/>
+    * <b>2.2.4.2.</b> Users shall receive notifications for the concerts the people they follow will attend to<br/>
+* <b>2.2.5.</b> Users shall be able to save their favorite concerts to a "Favorites" list. (?)<br/>
+* <b>2.2.6.</b>Users shall be able to share comments or favorite concerts to their social networking profiles such as Facebook, Twitter, Google+, etc. (?)<br/>
+* <b>2.2.7.</b>Users shall be able to edit personal details including username, name, e-mail, password(?)<br/>
+* <b>2.2.8.</b>Users shall be able to save past concerts to a "Concerts Diary" list.  (?)<br/>
+* <b>2.2.9.</b>Users shall be able to save concerts that they will attend to a "Concerts Wishlist" list.  (?)<br/>
+* <b>2.2.10.</b>Users shall be able to follow an artist or a venue to get notificated all related concerts. (?)<br/>
+* <b>2.2.11.</b>Users shall be able to send messages to other users (?)<br/>
+* <b>2.2.12.</b>Users shall be able to invite other users to a concert. (?)<br/>
+* <b>2.2.13.</b>Users shall be able show if they are currently at a concert in their profile. (?)<br/>
 
 
 
-### 1.3. Concert Pages
+### 2.3. Concert Pages
 
-* <b>1.3.1.</b> Users shall be able to create concert pages by providing information about the performing artist, location and date; price if desired.<br/>
-* <b>1.3.2.</b> The location (venue) shall be provided by Google Maps API.<br/>
-* <b>1.3.3.</b> Users shall be able to provide additional information using semantic tags.<br/>
-    * <b>1.3.3.1.</b> Semantic tags shall not be predefined.<br/>
-* <b>1.3.4.</b> Users shall be able to mark a concert as "attended" or "will attend."<br/>
-* <b>1.3.5.</b> Users shall be able to see how many people have marked the concert as "attended" or "will attend".<br/>
-* <b>1.3.6.</b> The attendees shall be able to add comments to the concert pages.<br/>
-* <b>1.3.7.</b> The attendees shall be able to rate other users' comments up or down.<br/>
-* <b>1.3.8.</b> Comments with higher ratings shall be shown above those that have lower ratings.<br/>
-* <b>1.3.9.</b> The attendees of a concert shall be able to rate the concert after the event.<br/>
-* <b>1.3.10.</b> Different pages shall be able to be created for the same event.<br/>
-    * <b>1.3.10.1.</b> In the last step of an event creation, duplicate event check shall be done according to the performing artist, location and date information comparison and its results shall be shown to the user.<br/>
-        * <b>1.3.10.1.1.</b>	To finish the event creation, the user shall be requested to confirm that the event s/he creates is not a duplicate of the events shown on these results.<br/>
-        * <b>1.3.10.1.2.</b>	Users shall be able to suggest merge of two event pages if they belong to the same concert. The crafting system shall give the most validated information about the concert.<br/>
-* <b>1.3.11.</b> Users shall be able to verify, request editing the concert information and also suggest event image on the event page. <br/>
-* <b>1.3.12.</b> The owners of the ill-intentioned merge or edit requests detected by user reports shall be banned by the system/administrators.<br/>
-* <b>1.3.13.</b> Guests and users shall be able to view any event created.<br/>
+* <b>2.3.1.</b> Users shall be able to create concert pages by providing information about the performing artist, location and date; price if desired.<br/>
+* <b>2.3.2.</b> The location (venue) shall be provided by Google Maps API.<br/>
+* <b>2.3.3.</b> Users shall be able to provide additional information using semantic tags.<br/>
+    * <b>2.3.3.1.</b> Semantic tags shall not be predefined.<br/>
+* <b>2.3.4.</b> Users shall be able to mark a concert as "attended" or "will attend."<br/>
+* <b>2.3.5.</b> Users shall be able to see how many people have marked the concert as "attended" or "will attend".<br/>
+* <b>2.3.6.</b> The attendees shall be able to add comments to the concert pages.<br/>
+* <b>2.3.7.</b> The attendees shall be able to rate other users' comments up or down.<br/>
+* <b>2.3.8.</b> Comments with higher ratings shall be shown above those that have lower ratings.<br/>
+* <b>2.3.9.</b> The attendees of a concert shall be able to rate the concert after the event.<br/>
+* <b>2.3.10.</b> Different pages shall be able to be created for the same event.<br/>
+    * <b>2.3.10.1.</b> In the last step of an event creation, duplicate event check shall be done according to the performing artist, location and date information comparison and its results shall be shown to the user.<br/>
+        * <b>2.3.10.1.1.</b> To finish the event creation, the user shall be requested to confirm that the event s/he creates is not a duplicate of the events shown on these results.<br/>
+        * <b>2.3.10.1.2.</b> Users shall be able to suggest merge of two event pages if they belong to the same concert. The crafting system shall give the most validated information about the concert.<br/>
+* <b>2.3.11.</b> Users shall be able to verify, request editing the concert information and also suggest event image on the event page. <br/>
+* <b>2.3.12.</b> The owners of the ill-intentioned merge or edit requests detected by user reports shall be banned by the system/administrators.<br/>
+* <b>2.3.13.</b> Guests and users shall be able to view any event created.<br/>
 
-### 1.4. Searching
+### 2.4. Searching
 
-* <b>1.4.1.</b> Users shall be able to search for concerts by their artists, locations, dates and other features<br/>
-* <b>1.4.2.</b> Users shall be able to search for other users by their usernames, names, email addresses and other
+* <b>2.4.1.</b> Users shall be able to search for concerts by their artists, locations, dates and other features<br/>
+* <b>2.4.2.</b> Users shall be able to search for other users by their usernames, names, email addresses and other
 	features<br/>
-* <b>1.4.3.</b> Users shall be able to semantically search through concert in order to find concert to their liking
+* <b>2.4.3.</b> Users shall be able to semantically search through concert in order to find concert to their liking
 	without specifying definite artists, locations dates etc.<br/>
-* <b>1.4.4.</b> Users shall be able to do location based search in order to find concerts<br/>
-* <b>1.4.5.</b> Users shall be able to do both simple general search and filtered advanced search<br/>
-    * <b>1.4.5.1.</b> Simple search shall match using tags and keywords and should work as initial search<br/>
-    * <b>1.4.5.2.</b> Advanced search shall include detailed matching with filters and shall be available to use on                 results of the initial search.</br>
+* <b>2.4.4.</b> Users shall be able to do location based search in order to find concerts<br/>
+* <b>2.4.5.</b> Users shall be able to do both simple general search and filtered advanced search<br/>
+    * <b>2.4.5.1.</b> Simple search shall match using tags and keywords and should work as initial search<br/>
+    * <b>2.4.5.2.</b> Advanced search shall include detailed matching with filters and shall be available to use on results of the initial search.</br>
 
-### 1.5. Recommendation
+### 2.5. Recommendation
 
-* <b>1.5.1.</b> Users shall have a recommendations panel in their home page which will display the recommended
+* <b>2.5.1.</b> Users shall have a recommendations panel in their home page which will display the recommended
 	concerts for the user<br/>
-    * <b>1.5.1.1.</b> The recommended concerts shall be chosen based on several criteria including: concert history,
+    * <b>2.5.1.1.</b> The recommended concerts shall be chosen based on several criteria including: concert history,
 	followed users, musical interests, favorite bands<br/>
-    * <b>1.5.1.2.</b> Users shall receive semantic tag based recommendations such as the concerts that have similar 
+    * <b>2.5.1.2.</b> Users shall receive semantic tag based recommendations such as the concerts that have similar 
 	semantic tags to the concerts that the user has attended to in the past<br/>
 
-## 2. Nonfunctional Requirements
+## 3. Nonfunctional Requirements
 
-### 2.1. Privacy
+### 3.1. Privacy
 
-* <b>2.1.1.</b> Any personal information a user chooses not to share shall never be shown to any other user<br/>
-* <b>2.1.2.</b> Users shall be able to determine what information to share with other users in a very detailed manner, such that every piece of information the user provides will have the option to be shared or not shared.</br>
-* <b>2.1.3.</b> Users shall be reminded to review their information sharing options as soon as they register to the system.</br>
+* <b>3.1.1.</b> Any personal information a user chooses not to share shall never be shown to any other user<br/>
+* <b>3.1.2.</b> Users shall be able to determine what information to share with other users in a very detailed manner, such that every piece of information the user provides will have the option to be shared or not shared.</br>
+* <b>3.1.3.</b> Users shall be reminded to review their information sharing options as soon as they register to the system.</br>
 
-### 2.2. Portability
+### 3.2. Portability
 
-* <b>2.2.1.</b> The website shall support the following browsers: Firefox, Chrome, Edge, Internet Explorer,
+* <b>3.2.1.</b> The website shall support the following browsers: Firefox, Chrome, Edge, Internet Explorer,
 	Safari and Opera<br/>
-* <b>2.2.2.</b> The Android application shall support all Android versions higher than 4.1.0.<br/>
+* <b>3.2.2.</b> The Android application shall support all Android versions higher than 4.1.0.<br/>
 
-### 2.3. User Friendliness
+### 3.3. User Friendliness
 
-* <b>2.3.1.</b> In their homepage users shall be able to see the concerts recommended for them, search for concerts,
+* <b>3.3.1.</b> In their homepage users shall be able to see the concerts recommended for them, search for concerts,
 	see the concerts the people they follow will attend
-* <b>2.3.2.</b> Users shall receive no emails from the service, other than account related critical emails (account 
+* <b>3.3.2.</b> Users shall receive no emails from the service, other than account related critical emails (account 
 	activation, lost password etc.), unless they explicitly request to do so.<br/>
-* <b>2.3.3.</b> Native language of the application shall be English, but users shall be able to choose between the available languages. **(?)** <br/>
-    * <b>2.3.3.1.</b> Available languages shall include English and Turkish.
-* <b>2.3.4.</b> There shall be a complete, unambiguous, structured user manual<br/>
+* <b>3.3.3.</b> The language of the application shall be English.<br/>
+* <b>3.3.4.</b> There shall be a complete, unambiguous, structured user manual<br/>
 
 
-### 2.4. Security and Reliability
+### 3.4. Security and Reliability
 
-* <b>2.4.1.</b> User passwords shall be archived in the database in a hashed and crypted manner<br/>
-* <b>2.4.2.</b> An offline backup of the database shall be maintained and updated weekly<br/>
-* <b>2.4.3.</b> The website and the application shall be available upon request by the users<br/>
-* <b>2.4.4.</b> Updates that users make shall be available in minimum time possible<br/>
-* <b>2.4.5.</b> The system shall have a low possibility of failure<br/>
-* <b>2.4.6.</b> In the event of a failure, the system will be available again with no data loss under 6 hours.<br/><br/>
-* <b>2.4.7.</b> When under unexpectedly large workload, malicious or not, precautions shall be taken to prevent system failure and impact user access as little as possible **(?)** <br/>
-* <b>2.4.8.</b> Measures shall be taken to identify and disallow unauthorized access **(?)** <br/>
+* <b>3.4.1.</b> User passwords shall be archived in the database in a hashed and crypted manner<br/>
+* <b>3.4.2.</b> An offline backup of the database shall be maintained and updated weekly<br/>
+* <b>3.4.3.</b> In the event of a failure, the system will be available again under 24 hours and the data loss shall be limited to the last 12 hours.<br/><br/>
