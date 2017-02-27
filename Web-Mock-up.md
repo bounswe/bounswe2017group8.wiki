@@ -13,4 +13,4 @@
 ##Your Concerts Page
 ##Somebody else's Profile Page
 Registered Home Page:
-![Registered Main Page (Web)]https://github.com/rvarol/IBM_Watson/blob/master/images/regmainpage.png)
+![Registered Main Page](https://github.com/rvarol/IBM_Watson/blob/master/images/regmainpage.png)
