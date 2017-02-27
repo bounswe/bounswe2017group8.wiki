@@ -65,7 +65,7 @@
 * <b>2.2.2.</b> Users shall be able to provide a profile picture<br/>
     * <b>2.2.2.1.</b> Following formats shall be accepted: JPG, PNG, BMP, TIFF<br/>
     * <b>2.2.2.2.</b> If the provided profile picture exceeds 200 pixels in any dimension, it will be resized such that 
-	the it doesn't exceed 200 pixels in any dimension<br/>
+	it doesn't exceed 200 pixels in any dimension<br/>
 * <b>2.2.3.</b> Users shall be able to display the concerts they have attended or will attend in their profile<br/>
 * <b>2.2.4.</b> Users shall be able to follow other users<br/>
     * <b>2.2.4.1.</b> Following other users shall be based on an approval system, in which a follow request shall be
