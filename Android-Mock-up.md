@@ -1,21 +1,27 @@
 ##Home Page
 ![Home Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/Home%20Page%20Android.png)
+When a user comes to the website he/she sees a home page which contains information about upcoming concerts and shows trending artists.
 ##Sing Up
 ##Log In
 ##Edit Profile Page
 ![Edit Profile Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/edit%20profile%20page1.png)
 ![Edit Profile Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/edit%20profile%20page%202.png)
 ![Edit Profile Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/edit%20profil%20page%203.png)
+At the first login the website asks the user to complete editing profile. The profile can also be edited later. At this page basic personal information, places the user have lived, favorite artists and music styles, contact information and privacy settings can be edited, also user may add friends at this page.
 ##Registered User Home Page
 ![Registered Home Page](https://github.com/rvarol/IBM_Watson/blob/master/images/regmainpage%28android%29.png)
+Once logged in the home page becomes more personal. It shows concerts based on users interests and the people he/she follows. It shows a calendar and suggests users people to follow. It also show a button to create a new concert.
 ##Simple Search Page
 ##Advanced Search Page
 ![Registered Home Page](http://i65.tinypic.com/2va0boy.png)
+When a simple search is not enough users can do an advanced search where you can specify artist, venue, date, and genre for concerts and name for other people. Users can also get recommendations.
 ##Concert Page
 ##Create a Concert
 ![Concert Creation Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/Concert%20Creation%20Page.png)
+If a user can't find a concert he/she can create one. At concert creation page user can give the name of artist, choose location and date for the concert, post photos for the concerts and give additional information in the textbox.
 ##Is This The Same Concert?
 ![Approval of Non-duplicate Concert](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/Approval%20of%20non-duplicate%20concert.png)
+When user tries to create a concert, the website asks if the concert is same with one of the already created concerts. If user chooses "Yes" the new concert is discarded else it is created.
 ##Your Concert Page
 ##Profile Page
 ##Your Concerts Page
