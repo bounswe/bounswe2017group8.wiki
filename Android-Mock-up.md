@@ -12,5 +12,4 @@
 ##Your Concert Page
 ##Profile Page
 ##Your Concerts Page
-Registered Home Page
 ##Somebody else's Profile Page
