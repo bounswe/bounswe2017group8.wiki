@@ -2,7 +2,9 @@
 
 <b>Non-user:</b> A person who is browsing the website but has not logged in with a valid account. This person has limited access to the content of the website.<br/>
 
-<b>User:</b> A person who has logged in with a valid account. This person has full access to the content of the website.
+<b>User:</b> A person who has logged in with a valid account. This person has full access to the content of the website.<br/>
+
+<b>Attendee:</b> A person who attends a particular concert. This person marks that concert as "attended" or "will attend."<br/>
 
 <b>Valid username:</b> A unique username that is at least 5 characters and at most 16 characters long, starts with an English letter and only contains alpha-numeric characters, underscore and hyphen.<br/>
 
@@ -33,6 +35,8 @@
 <b>Sharing options:</b> A set of options, configurable through the profile page, that states whether a piece of personal information is to be shown to the public or not.<br/>
 
 <b>Off-line backup:</b> A backup of the database that is kept in a physical storage medium inaccessible through Internet.<br/>
+
+<b>Crafting system:</b> If a concert has more than one concert page and some users report the conflict, these pages shall be merged to a unique page. Information shall be concatenated and the most validated ones by the users shall remain while the rest shall be removed.<br/>
 
 # 2. Functional Requirements
 
@@ -97,7 +101,7 @@
         * <b>2.3.10.1.2.</b> Users shall be able to suggest merge of two concert pages if they belong to the same concert. The crafting system shall give the most validated information about the concert.<br/>
 * <b>2.3.11.</b> Users shall be able to verify, request editing the concert information and also suggest concert image on the concert page. <br/>
 * <b>2.3.12.</b>  The edit/merge requests shall be rated by the users and they shall be accepted only after a specific number of good ratings. This type of ratings shall simply be binary, confirm or reject.<br/>
-* <b>2.3.13.</b> Guests and users shall be able to view any concert created.<br/>
+* <b>2.3.13.</b> Non-users and users shall be able to view any concert created.<br/>
 
 ### 2.4. Searching
 
