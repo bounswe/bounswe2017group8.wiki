@@ -1,5 +1,5 @@
 ##Home Page
-##Sing Up
+##Sign Up
 ##Log In
 ##Edit Profile Page
 ##Registered User Home Page
