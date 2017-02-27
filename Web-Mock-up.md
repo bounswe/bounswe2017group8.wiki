@@ -15,6 +15,7 @@ Once logged in the home page becomes more personal. It shows concerts based on u
 When a simple search is not enough users can do an advanced search where you can specify artist, venue, date, and genre for concerts and name for other people. Users can also get recommendations.
 ##Concert Page
 ![Concert Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/A%20Concert%20Page.png)
+In a concert event page you can find all the details about the concert and you may suggest changes to the author of the concert page or edit it yourself via permission.
 ##Create a Concert
 ![Concert Creation Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/Concert%20Creation%20Page.png)
 If a user can't find a concert he/she can create one. At concert creation page user can give the name of artist, choose location and date for the concert, post photos for the concerts and give additional information in the textbox.
