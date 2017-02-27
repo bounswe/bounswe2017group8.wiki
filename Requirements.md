@@ -101,7 +101,7 @@
 
 ### 2.4. Searching
 
-* <b>2.4.1.</b> Users shall be able to search for concerts by their artists, locations, dates and other features<br/>
+* <b>2.4.1.</b> Users shall be able to search for concerts by their artists, locations, dates, semantic tags and other features<br/>
 * <b>2.4.2.</b> Users shall be able to search for other users by their usernames, names, email addresses and other
 	features<br/>
 * <b>2.4.3.</b> Users shall be able to semantically search through concert in order to find concert to their liking
@@ -110,6 +110,7 @@
 * <b>2.4.5.</b> Users shall be able to do both simple general search and filtered advanced search<br/>
     * <b>2.4.5.1.</b> Simple search shall match using tags and keywords and should work as initial search<br/>
     * <b>2.4.5.2.</b> Advanced search shall include detailed matching with filters and shall be available to use on results of the initial search.</br>
+        * <b>2.4.5.2.1.</b> Filters shall include specific venue, time interval, music genre, artist/group, creator of the event of the concert page.  </br>
 
 ### 2.5. Recommendation
 
