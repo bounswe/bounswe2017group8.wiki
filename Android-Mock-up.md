@@ -1,4 +1,5 @@
 ##Home Page
+![Home Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/Home%20Page%20Android.png)
 ##Sing Up
 ##Log In
 ##Edit Profile Page
