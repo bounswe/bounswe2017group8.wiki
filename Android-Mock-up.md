@@ -13,4 +13,4 @@
 ##Your Concerts Page
 Registered Home Page
 ##Somebody else's Profile Page
-![](https://github.com/rvarol/SiNW-MD-Simulations/blob/master/regmainpage%28android%292.png)
+![Registered Home Page](https://github.com/rvarol/IBM_Watson/blob/master/images/regmainpage%28android%29.png)
