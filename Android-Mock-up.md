@@ -3,6 +3,9 @@
 ##Sing Up
 ##Log In
 ##Edit Profile Page
+![Edit Profile Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/edit%20profile%20page1.png)
+![Edit Profile Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/edit%20profile%20page%202.png)
+![Edit Profile Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/edit%20profil%20page%203.png)
 ##Registered User Home Page
 ![Registered Home Page](https://github.com/rvarol/IBM_Watson/blob/master/images/regmainpage%28android%29.png)
 ##Simple Search Page
