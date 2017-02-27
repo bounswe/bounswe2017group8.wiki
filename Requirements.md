@@ -81,23 +81,23 @@
 
 ### 2.3. Concert Pages
 
-* <b>2.3.1.</b> Users shall be able to create concert pages by providing information about the performing artist, location and date; price if desired.<br/>
+* <b>2.3.1.</b> Users shall be able to create concert pages by providing information about the performing artist, location and date.<br/>
 * <b>2.3.2.</b> The location (venue) shall be provided by Google Maps API.<br/>
 * <b>2.3.3.</b> Users shall be able to provide additional information using semantic tags.<br/>
-    * <b>2.3.3.1.</b> Semantic tags shall not be predefined.<br/>
+    * <b>2.3.3.1.</b> Semantic tags shall be fetched by a query to a third party data service such as WikiData, then the user shall be able to select the appropriate tags.<br/>
 * <b>2.3.4.</b> Users shall be able to mark a concert as "attended" or "will attend."<br/>
 * <b>2.3.5.</b> Users shall be able to see how many people have marked the concert as "attended" or "will attend".<br/>
 * <b>2.3.6.</b> The attendees shall be able to add comments to the concert pages.<br/>
 * <b>2.3.7.</b> The attendees shall be able to rate other users' comments up or down.<br/>
-* <b>2.3.8.</b> Comments with higher ratings shall be shown above those that have lower ratings.<br/>
-* <b>2.3.9.</b> The attendees of a concert shall be able to rate the concert after the event.<br/>
-* <b>2.3.10.</b> Different pages shall be able to be created for the same event.<br/>
-    * <b>2.3.10.1.</b> In the last step of an event creation, duplicate event check shall be done according to the performing artist, location and date information comparison and its results shall be shown to the user.<br/>
-        * <b>2.3.10.1.1.</b> To finish the event creation, the user shall be requested to confirm that the event s/he creates is not a duplicate of the events shown on these results.<br/>
-        * <b>2.3.10.1.2.</b> Users shall be able to suggest merge of two event pages if they belong to the same concert. The crafting system shall give the most validated information about the concert.<br/>
-* <b>2.3.11.</b> Users shall be able to verify, request editing the concert information and also suggest event image on the event page. <br/>
-* <b>2.3.12.</b> The owners of the ill-intentioned merge or edit requests detected by user reports shall be banned by the system/administrators.<br/>
-* <b>2.3.13.</b> Guests and users shall be able to view any event created.<br/>
+* <b>2.3.8.</b> Comments with higher ratings shall be shown above those that have lower ratings. Also, there shall be an option to sort according to recency (latest comment first). <br/>
+* <b>2.3.9.</b> The attendees of a concert shall be able to rate the concert after the concert.<br/>
+* <b>2.3.10.</b> Different pages shall be able to be created for the same concert.<br/>
+    * <b>2.3.10.1.</b> In the last step of an concert creation, duplicate concert check shall be done according to the performing artist, location and date information comparison and its results shall be shown to the user.<br/>
+        * <b>2.3.10.1.1.</b> To finish the concert creation, the user shall be requested to confirm that the concert s/he creates is not a duplicate of the concerts shown on these results.<br/>
+        * <b>2.3.10.1.2.</b> Users shall be able to suggest merge of two concert pages if they belong to the same concert. The crafting system shall give the most validated information about the concert.<br/>
+* <b>2.3.11.</b> Users shall be able to verify, request editing the concert information and also suggest concert image on the concert page. <br/>
+* <b>2.3.12.</b>  The edit/merge requests shall be rated by the users and they shall be accepted only after a specific number of good ratings. This type of ratings shall simply be binary, confirm or reject.<br/>
+* <b>2.3.13.</b> Guests and users shall be able to view any concert created.<br/>
 
 ### 2.4. Searching
 
