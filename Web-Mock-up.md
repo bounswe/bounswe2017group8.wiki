@@ -1,4 +1,5 @@
 ##Home Page
+![Home Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/Home%20Page%20(before%20login).png)
 ##Sign Up
 ##Log In
 ##Edit Profile Page
