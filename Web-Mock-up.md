@@ -3,6 +3,7 @@
 ##Log In
 ##Edit Profile Page
 ##Registered User Home Page
+![Registered Main Page](https://github.com/rvarol/IBM_Watson/blob/master/images/regmainpage.png)
 ##Simple Search Page
 ##Advanced Search Page
 ##Concert Page
@@ -13,4 +14,3 @@
 ##Your Concerts Page
 ##Somebody else's Profile Page
 Registered Home Page:
-![Registered Main Page](https://github.com/rvarol/IBM_Watson/blob/master/images/regmainpage.png)
