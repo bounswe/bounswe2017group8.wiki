@@ -13,4 +13,4 @@
 ##Your Concerts Page
 ##Somebody else's Profile Page
 Registered Home Page:
-![Registered Main Page (Web)](https://github.com/rvarol/SiNW-MD-Simulations/blob/master/regmainpage.png?raw=true)
+![Registered Main Page (Web)]https://github.com/rvarol/IBM_Watson/blob/master/images/regmainpage.png)
