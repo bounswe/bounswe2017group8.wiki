@@ -2,7 +2,9 @@
 ![Home Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/Home%20Page%20(before%20login).png)
 When a user comes to the website he/she sees a home page which contains information about upcoming concerts and shows trending artists.
 ##Sign Up
+![Sign Up Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/Web%20Sign%20Up.PNG?raw=true)
 ##Log In
+![Log In Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/Web%20Log%20in.PNG?raw=true)
 ##Edit Profile Page
 ![Edit Profile Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/edit%20profile%20page.png)
 At the first login the website asks the user to complete editing profile. The profile can also be edited later. At this page basic personal information, places the user have lived, favorite artists and music styles, contact information and privacy settings can be edited, also user may add friends at this page.
