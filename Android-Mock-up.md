@@ -16,6 +16,7 @@ Once logged in the home page becomes more personal. It shows concerts based on u
 ![Registered Home Page](http://i65.tinypic.com/2va0boy.png)  
 When a simple search is not enough users can do an advanced search where you can specify artist, venue, date, and genre for concerts and name for other people. Users can also get recommendations.
 ##Concert Page
+![Concer Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/Concert%20Android%20Page.png)
 ##Create a Concert
 ![Concert Creation Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/Concert%20Creation%20Page.png)  
 If a user can't find a concert he/she can create one. At concert creation page user can give the name of artist, choose location and date for the concert, post photos for the concerts and give additional information in the textbox.
