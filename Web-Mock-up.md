@@ -2,6 +2,7 @@
 ##Sign Up
 ##Log In
 ##Edit Profile Page
+![Edit Profile Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/edit_profil_page.png)
 ##Registered User Home Page
 ![Registered Main Page](https://github.com/rvarol/IBM_Watson/blob/master/images/regmainpage.png)
 ##Simple Search Page
