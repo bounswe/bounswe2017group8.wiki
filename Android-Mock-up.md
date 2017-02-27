@@ -1,8 +1,10 @@
 ##Home Page
 ![Home Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/Home%20Page%20Android.png)  
 When a user comes to the website he/she sees a home page which contains information about upcoming concerts and shows trending artists.
-##Sing Up
+##Sign Up
+![Sign Up Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/Android%20Sign%20Up.PNG?raw=true)
 ##Log In
+![Log In Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/Android%20Log%20in.PNG?raw=true)
 ##Edit Profile Page
 ![Edit Profile Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/edit%20profile%20page1.png)
 ![Edit Profile Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/edit%20profile%20page%202.png)
