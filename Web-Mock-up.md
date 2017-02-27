@@ -13,4 +13,3 @@
 ##Profile Page
 ##Your Concerts Page
 ##Somebody else's Profile Page
-Registered Home Page:
