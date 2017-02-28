@@ -27,7 +27,7 @@ In a concert event page you can find all the details about the concert and you m
 If a user can't find a concert he/she can create one. At concert creation page user can give the name of artist, choose location and date for the concert, post photos for the concerts and give additional information in the textbox.
 ##Is This The Same Concert?
 ![Approval of Non-duplicate Concert](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Android/Approval%20of%20non-duplicate%20concert.png)  
-When user tries to create a concert, the website asks if the concert is same with one of the already created concerts. If user chooses "Yes" the new concert is discarded else it is created.
+When user tries to create a concert, the website asks if the concert is same with one of the already created concerts. If user chooses "Yes", the new concert is created else it is not.
 ##Your Concert Page
 ##Profile Page
 ##Your Concerts Page
