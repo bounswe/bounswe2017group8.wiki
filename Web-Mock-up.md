@@ -3,8 +3,10 @@
 When a user comes to the website he/she sees a home page which contains information about upcoming concerts and shows trending artists.
 ##Sign Up
 ![Sign Up Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/Web%20Sign%20Up.PNG?raw=true)
+If the user wants to get recommendations and create concerts he/she needs to sign up by clicking the sign up button at the home page. At the sign up page users are asked to either fill in some basic information or connect to Facebook or Google to sign up. User is also able go to log in page from this page if he/she already has an account or search for concerts if he/she doesn't want to create one.
 ##Log In
 ![Log In Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/Web%20Log%20in.PNG?raw=true)
+If the user comes to the log in page he/she needs to write username or e-mail and password or connect to Facebook or Google to log in. User can also go to sign up page if he/she doesn't have an account. 
 ##Edit Profile Page
 ![Edit Profile Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/edit%20profile%20page.png)
 At the first login the website asks the user to complete editing profile. The profile can also be edited later. At this page basic personal information, places the user have lived, favorite artists and music styles, contact information and privacy settings can be edited, also user may add friends at this page.
