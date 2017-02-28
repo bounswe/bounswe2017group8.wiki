@@ -9,7 +9,7 @@ If the user wants to get recommendations and create concerts he/she needs to sig
 If the user comes to the log in page he/she needs to write username or e-mail and password or connect to Facebook or Google to log in. User can also go to sign up page if he/she doesn't have an account. 
 ##Edit Profile Page
 ![Edit Profile Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/edit%20profile%20page.png)
-At the first login the website asks the user to complete editing profile. The profile can also be edited later. At this page basic personal information, places the user have lived, favorite artists and music styles, contact information and privacy settings can be edited, also user may add friends at this page.
+At the first login, the website asks the user to complete editing profile. The profile can also be edited later. At this page basic personal information, places the user have lived, favorite artists and music styles, contact information and privacy settings can be edited, also user may add friends at this page.
 ##Registered User Home Page
 ![Registered Main Page](https://github.com/rvarol/IBM_Watson/blob/master/images/regmainpage.png)
 Once logged in the home page becomes more personal. It shows concerts based on users interests and the people he/she follows. It shows a calendar and suggests users people to follow. It also show a button to create a new concert.
