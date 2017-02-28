@@ -1,6 +1,6 @@
 ##Home Page
 ![Home Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/Home%20Page%20(before%20login).png)
-When a user comes to the website he/she sees a home page which contains information about upcoming concerts and shows trending artists.
+When a user comes to the website he/she sees a home page which contains information about upcoming concerts and shows trending artists. The user can do a search with the search bar and the results will be shown at the recommended concerts section or the user can sign up using the sign up button.  
 ##Sign Up
 ![Sign Up Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/Web%20Sign%20Up.PNG?raw=true)
 If the user wants to get recommendations and create concerts he/she needs to sign up by clicking the sign up button at the home page. At the sign up page users are asked to either fill in some basic information or connect to Facebook or Google to sign up. User is also able go to log in page from this page if he/she already has an account or search for concerts if he/she doesn't want to create one.
@@ -13,10 +13,9 @@ At the first login the website asks the user to complete editing profile. The pr
 ##Registered User Home Page
 ![Registered Main Page](https://github.com/rvarol/IBM_Watson/blob/master/images/regmainpage.png)
 Once logged in the home page becomes more personal. It shows concerts based on users interests and the people he/she follows. It shows a calendar and suggests users people to follow. It also show a button to create a new concert.
-##Simple Search Page
 ##Advanced Search Page
 ![Registered Main Page](http://i66.tinypic.com/34rvr14.png)
-When a simple search is not enough users can do an advanced search where you can specify artist, venue, date, and genre for concerts and name for other people. Users can also get recommendations.
+When a simple search is not enough users can do an advanced search where you can specify artist, venue, date, and genre for concerts and name for other people. Users can also get recommendations at this page.
 ##Concert Page
 ![Concert Page](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/A%20Concert%20Page.png)
 In a concert event page you can find all the details about the concert and you may suggest changes to the author of the concert page or edit it yourself via permission.
