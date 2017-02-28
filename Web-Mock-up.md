@@ -25,5 +25,3 @@ If a user can't find a concert he/she can create one. At concert creation page u
 ##Is This The Same Concert?
 ![Approval of Non-duplicate Concert](https://github.com/bounswe/bounswe2017group8/blob/master/Mock-up/Web/Approval%20of%20non-duplicate%20concert.png)
 When user tries to create a concert, the website asks if the concert is same with one of the already created concerts. If user chooses "Yes", the new concert is created else it is not.
-##Your Concerts Page
-##Somebody else's Profile Page
