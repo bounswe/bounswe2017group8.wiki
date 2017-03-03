@@ -24,7 +24,8 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2017group8/wiki/Communication-Plan)
 * [Requirements (Draft)] (https://github.com/bounswe/bounswe2017group8/wiki/Requirements) 
 
-### Mock-up
+### Project Design
 
+* Use Cases
 * [Web Mock-up](https://github.com/bounswe/bounswe2017group8/wiki/Web-Mock-up)
 * [Android Mock-up](https://github.com/bounswe/bounswe2017group8/wiki/Android-Mock-up)
