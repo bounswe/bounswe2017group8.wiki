@@ -26,6 +26,6 @@
 
 ### Project Design
 
-* Use Cases
+* [Use Cases] (https://github.com/bounswe/bounswe2017group8/wiki/Use-Cases)
 * [Web Mock-up](https://github.com/bounswe/bounswe2017group8/wiki/Web-Mock-up)
 * [Android Mock-up](https://github.com/bounswe/bounswe2017group8/wiki/Android-Mock-up)
