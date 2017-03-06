@@ -23,7 +23,7 @@
 |<b>Extensions:</b> <br/>1. The information user has entered is invalid in which case he/she is prompted with an error message indicating that the login attemp was unsuccesfull.<br/>2. User has tried to log into an account unsuccesfully for five consecutive times in which case an email confirmation will be required for this account even if the correct credentials is provided at a later time.|
 |<b>Post-conditions:</b> <br/>1. User is logged into the system an is able to use the facilities provided to registered users.|
 
-| <b>Use Case 3: Searhing for concerts and users</b> |
+| <b>Use Case 3: Searching for concerts and users</b> |
 |-------------------|
 |<b>Actors:</b> Registered user, Unregistered user|
 |<b>Description:</b> A user is able to search for existing concert pages by specifying their artists, locations, dates, tags or creators. A user is also able to search for registered users by specifying their user names.|
@@ -72,3 +72,13 @@
 |<b>Normal flow of events:</b> <br/>1. User navigates to another user's profile page which can be linked from different pages such as the home page or from the results of a search or through a concert page etc. <br/>2. The basic profile info of the user is displayed such as Profile Picture, Name, Location, Age, Gender, Musical Interest(these fields can be decided not to be shown in privacy setting by the user). In addition the user can see the other user's past concerts, upcoming concerts and the people that he/she follows. <br/> 3. There is also a "Follow" button that is showed only to the registered users. <br/>|
 |<b>Extensions:</b> <br/>1. None|
 |<b>Post-conditions:</b> <br/>1. User is shown the information about the other user that he/she is interested in.<br/>2. Only the Registered user is presented the option to "follow" the other user that he/she is looking at.|
+
+| <b>Use Case 8: Editing user's profile</b> |
+|-------------------|
+|<b>Actors:</b> Registered user|
+|<b>Description:</b> A user is able to edit his/her profile.|
+|<b>Triggers:</b> A user navigates to his profile and clicks edit.|
+|<b>Pre-conditions:</b> <br/>1. The user account is not suspended or deleted..|
+|<b>Normal flow of events:</b> <br/>1. User navigates to own profile page which can be linked from the top menu or from other pages like a concert. <br/>2. The basic profile info of the user is displayed such as Profile Picture, Name, Location, Age, Gender, Musical Interest(these fields can be decided not to be shown in privacy setting by the user). There is also an edit button. <br/> 3. User can edit or hide fields from other users. <br/>|
+|<b>Extensions:</b> <br/>1. Privacy settings|
+|<b>Post-conditions:</b> <br/>1. User is shown the information about the other user that he/she is interested in.<br/>2. Registered user is only allowed to edit his/her own profile.|
