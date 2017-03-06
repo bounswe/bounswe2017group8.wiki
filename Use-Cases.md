@@ -92,3 +92,10 @@
 
 **Post-conditions:**<br/>
 - The non-registered user becomes a registered-user<br/>
+
+| <b>Use Case 1</b> |
+|-------------------|
+|<b>Actors:</b> |
+|<b>Description:</b> |
+|<b>Description:</b> |
+|<b>Description:</b> |
