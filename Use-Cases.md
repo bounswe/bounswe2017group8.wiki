@@ -32,7 +32,7 @@ Post-conditions:<br/>
 
 Use case: Searching<br/>
 
-Actors: Registered user, Unregistered user<br/>
+Actors: Registered user, Non-registered user<br/>
 
 Description: A user is able to search for existing concert pages by specifying their artists, locations, dates, tags or creators. A user is also able to search for registered users by specifying their user names.<br/>
 
@@ -87,7 +87,7 @@ Normal flow of events:<br/>
 4. The non-registered user completes the registration.
 5. The login page is redirected.
 
-Alternative Flows
+Alternative Flows<br/>
 2b. The non-registered user selects signing up with his/her social media account.
 
 Post-conditions:<br/>
