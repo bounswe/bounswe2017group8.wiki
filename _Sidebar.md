@@ -22,7 +22,7 @@
 * [API Research](https://github.com/bounswe/bounswe2017group8/wiki/API-Research)
 * [A Social Platform for Musical Concert-Goers](https://github.com/bounswe/bounswe2017group8/wiki/Concerts)
 * [Communication Plan](https://github.com/bounswe/bounswe2017group8/wiki/Communication-Plan)
-* [Requirements (Draft)] (https://github.com/bounswe/bounswe2017group8/wiki/Requirements) 
+* [Requirements] (https://github.com/bounswe/bounswe2017group8/wiki/Requirements) 
 
 ### Project Design
 
