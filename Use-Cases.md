@@ -68,3 +68,27 @@ Normal flow of events:<br/>
 Post-conditions:<br/>
 - The comment section of the related concert is updated and the new comments is now visible
 - The comment history of the user is updated
+
+----------------------------
+
+Use case: Registration
+
+Actors: Non-registered user<br/>
+
+Description: A non-registered user is able to create an account<br/>
+
+Pre-conditions:<br/>
+- Owning an e-mail address/social media account
+
+Normal flow of events:<br/>
+1. The non-registered user clicks the "Sign Up" button to navigate to the sign up screen.
+2a. The non-registered user enters his/her first name, last name, email address,a username and a password.
+3. The non-registered user accepts Concertify's terms&privacy policy.
+4. The non-registered user completes the registration.
+5. The login page is redirected.
+
+Alternative Flows
+2b. The non-registered user selects signing up with his/her social media account.
+
+Post-conditions:<br/>
+- The non-registered user becomes a registered-user
