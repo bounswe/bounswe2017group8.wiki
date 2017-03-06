@@ -151,3 +151,4 @@
 * <b>3.4.1.</b> User passwords shall be archived in the database in a hashed and crypted manner<br/>
 * <b>3.4.2.</b> An offline backup of the database shall be maintained and updated weekly<br/>
 * <b>3.4.3.</b> In the event of a failure, the system will be available again under 24 hours and the data loss shall be limited to the last 12 hours.<br/><br/>
+* <b>3.4.4.</b> After a certain account is attempted to login unsuccesfully five consecutive times. An email confirmation will be required to log into that account.
