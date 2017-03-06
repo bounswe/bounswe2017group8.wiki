@@ -62,3 +62,13 @@
 |<b>Normal flow of events:</b> <br/>1. User enters into a concert page.<br/>2. User enters the comment he/she desires into the comment box and sends the comment.<br/>3. The comment section of the related concert is updated and the new comment is displayed.|
 |<b>Extensions:</b> <br/>1. The comment entered by the user is too long (longer than 5 lines) in which case the first 5 lines of the comment is displayed with an option to show the rest of the comment.|
 |<b>Post-conditions:</b> <br/>1. Comment section of the related concert is updated.<br/>2. Comment count of the related concert is updated.<br/>3. Comment history of the user is updated.|
+
+| <b>Use Case 7: View another user's profile page</b> |
+|-------------------|
+|<b>Actors:</b> Registered user, Unregistered user|
+|<b>Description:</b> A user is able to view another user's profile page.|
+|<b>Triggers:</b> A user navigates to another user's profile page.|
+|<b>Pre-conditions:</b> <br/>1. Such a "user profile page" for what the user has been looking for exists.|
+|<b>Normal flow of events:</b> <br/>1. User navigates to another user's profile page which can be linked from different pages such as the home page or from the results of a search or through a concert page etc. <br/>2. The basic profile info of the user is displayed such as Profile Picture, Name, Location, Age, Gender, Musical Interest(these fields can be decided not to be shown in privacy setting by the user). In addition the user can see the other user's past concerts, upcoming concerts and the people that he/she follows. <br/> 3. There is also a "Follow" button that is showed only to the registered users. <br/>|
+|<b>Extensions:</b> <br/>1. None|
+|<b>Post-conditions:</b> <br/>1. User is shown the information about the other user that he/she is interested in.<br/>2. Only the Registered user is presented the option to "follow" the other user that he/she is looking at.|
