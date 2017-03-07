@@ -6,12 +6,12 @@
 | <b>Use Case 1: Registration</b> |
 |-------------------|
 |<b>Actors:</b> Unregistered user|
-|<b>Description:</b> An unregistered user creates an account an becomes a registered user through this process.|
+|<b>Description:</b> An unregistered user creates an account and becomes a registered user through this process.|
 |<b>Triggers:</b> The unregistered user clicks the "Sign Up" button to navigate to the sign up screen.|
 |<b>Pre-conditions:</b> <br/>1. User has succesfully loaded the registration page.<br/>2. User has an e-mail address/social media account.|
 |<b>Normal flow of events:</b> <br/>1. The registration page is displayed to the user which contains a form in which the user can fill the necessary information for account creation.<br/>2. User fills in the registration form entering at least the following information: First name, last name, an email address, a username and a password.<br/>3. The unregistered user accepts Concertify's terms&privacy policy.<br/>3. User receives an email from the system that has a link through which he/she can activate his/her account.<br/>4. User activates his/her account through the provided link.|
 |<b>Extensions:</b> <br/>1. User enters some invalid information such as an incorrectly formatted email address or invalid password in which case he/she is prompted with an error message indicating the erroneous information field. The valid information is kept and refilled when the registration page is reloaded.<br/>2. The unregistered user selects signing up with his/her social media account in which case he/she is redirected to the related confirmation page of the associated application.|
-|<b>Post-conditions:</b> <br/>1. A new record is created in the user database which contains the information provided by the user.<br/>2. User is now registered an is able to login using the information he/she provided during registration.|
+|<b>Post-conditions:</b> <br/>1. A new record is created in the user database which contains the information provided by the user.<br/>2. User is now registered and is able to login using the information he/she provided during registration.|
 
 | <b>Use Case 2: Logging into the system</b> |
 |-------------------|
@@ -19,14 +19,14 @@
 |<b>Description:</b> A user with an account is able to login to the system through this process.|
 |<b>Triggers:</b> A non-logged in user navigates to the login page.|
 |<b>Pre-conditions:</b> <br/>1. User has an existing valid account.<br/>2. The user account is not suspended or deleted.|
-|<b>Normal flow of events:</b> <br/>1. User is presented with a login form through which he can login to the system using his/her email or user name and password.<br/>2. User fills in the form with his/her credentials.<br/>3. User submits the form and logs into the sytem succesfully.|
-|<b>Extensions:</b> <br/>1. The information user has entered is invalid in which case he/she is prompted with an error message indicating that the login attemp was unsuccesfull.<br/>2. User has tried to log into an account unsuccesfully for five consecutive times in which case an email confirmation will be required for this account even if the correct credentials is provided at a later time.|
-|<b>Post-conditions:</b> <br/>1. User is logged into the system an is able to use the facilities provided to registered users.|
+|<b>Normal flow of events:</b> <br/>1. User is presented with a login form through which he can login to the system using his/her email or username and password.<br/>2. User fills in the form with his/her credentials.<br/>3. User submits the form and logs into the sytem succesfully.|
+|<b>Extensions:</b> <br/>1. The information user has entered is invalid in which case he/she is prompted with an error message indicating that the login attemp was unsuccesful.<br/>2. User has tried to log into an account unsuccesfully for five consecutive times in which case an email confirmation will be required for this account even if the correct credentials is provided at a later time.|
+|<b>Post-conditions:</b> <br/>1. User is logged into the system and is able to use the facilities provided to registered users.|
 
 | <b>Use Case 3: Searching for concerts and users</b> |
 |-------------------|
 |<b>Actors:</b> Registered user, Unregistered user|
-|<b>Description:</b> A user is able to search for existing concert pages by specifying their artists, locations, dates, tags or creators. A user is also able to search for registered users by specifying their user names.|
+|<b>Description:</b> A user is able to search for existing concert pages by specifying their artists, locations, dates, tags or creators. A user is also able to search for registered users by specifying their usernames.|
 |<b>Triggers:</b> A user make a search query through quick search bar or the advanced search form.|
 |<b>Pre-conditions:</b> <br/> 1. None|
 |<b>Normal flow of events:</b> <br/>1. User enters the keywords he/she would like to search for into the search bar.<br/>2. The system finds the concerts that match these keywords and produces a search result accordingly.<br/>3. User is presented with the search results and may go to a resulting concert page or user profile by clicking the related entry or may make a new search query if he/she is not satisfied with the results.|
@@ -37,7 +37,7 @@
 |-------------------|
 |<b>Actors:</b> Registered user|
 |<b>Description:</b> A user is able create a new concert page by providing certain information about it such as; artist, location and date.|
-|<b>Triggers:</b> A user presses the create a new concert page button.|
+|<b>Triggers:</b> A user clicks the "Create a New Concert Page" button.|
 |<b>Pre-conditions:</b> <br/> 1. The user is properly logged in.|
 |<b>Normal flow of events:</b> <br/>1. User navigates to the concert creation page.<br/>2. User fills in the following necessary information about the concert: artist, location and date.<br/>3. User fills additional information about the concert if he/she desires.<br/>4. User adds semantic tags to be associated with the concert page.<br/>5. User completes the concert creating procedure and a new concert page is created.|
 |<b>Extensions:</b> <br/>1. After the user completes page creation, existing concerts are compared to the new concert and if a similar concert already exists (same date, artist and location), the user is asked to verify that this is not the concert he/she is trying to create a page for.|
@@ -78,7 +78,7 @@
 |<b>Actors:</b> Registered user|
 |<b>Description:</b> A user is able to edit his/her profile.|
 |<b>Triggers:</b> A user navigates to his profile and clicks edit.|
-|<b>Pre-conditions:</b> <br/>1. The user account is not suspended or deleted..|
+|<b>Pre-conditions:</b> <br/>1. The user account is not suspended or deleted.|
 |<b>Normal flow of events:</b> <br/>1. User navigates to own profile page which can be linked from the top menu or from other pages like a concert. <br/>2. The basic profile info of the user is displayed such as Profile Picture, Name, Location, Age, Gender, Musical Interest(these fields can be decided not to be shown in privacy setting by the user). There is also an edit button. <br/> 3. User can edit or hide fields from other users. <br/>|
 |<b>Extensions:</b> <br/>1. Privacy settings|
 |<b>Post-conditions:</b> <br/>1. User is shown the information about the other user that he/she is interested in.<br/>2. Registered user is only allowed to edit his/her own profile.|
