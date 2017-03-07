@@ -20,7 +20,7 @@
 |<b>Triggers:</b> A non-logged in user navigates to the login page.|
 |<b>Pre-conditions:</b> <br/>1. User has an existing valid account.<br/>2. The user account is not suspended or deleted.|
 |<b>Normal flow of events:</b> <br/>1. User is presented with a login form through which he can login to the system using his/her email or username and password.<br/>2. User fills in the form with his/her credentials.<br/>3. User submits the form and logs into the sytem succesfully.|
-|<b>Extensions:</b> <br/>1. The information user has entered is invalid in which case he/she is prompted with an error message indicating that the login attemp was unsuccesful.<br/>2. User has tried to log into an account unsuccesfully for five consecutive times in which case an email confirmation will be required for this account even if the correct credentials is provided at a later time.<br/>3.User can also choose to log in with social media accounts.|
+|<b>Extensions:</b> <br/>1. The information user has entered is invalid in which case he/she is prompted with an error message indicating that the login attemp was unsuccesful.<br/>2. User has tried to log into an account unsuccesfully for five consecutive times in which case an email confirmation will be required for this account even if the correct credentials are provided at a later time.<br/>3.User can also choose to log in with social media accounts.|
 |<b>Post-conditions:</b> <br/>1. User is logged into the system and is able to use the facilities provided to registered users.|
 
 | <b>Use Case 3: Searching for concerts and users</b> |
