@@ -20,7 +20,7 @@
 |<b>Triggers:</b> A non-logged in user navigates to the login page.|
 |<b>Pre-conditions:</b> <br/>1. User has an existing valid account.<br/>2. The user account is not suspended or deleted.|
 |<b>Normal flow of events:</b> <br/>1. User is presented with a login form through which he can login to the system using his/her email or username and password.<br/>2. User fills in the form with his/her credentials.<br/>3. User submits the form and logs into the sytem succesfully.|
-|<b>Extensions:</b> <br/>1. The information user has entered is invalid in which case he/she is prompted with an error message indicating that the login attemp was unsuccesful.<br/>2. User has tried to log into an account unsuccesfully for five consecutive times in which case an email confirmation will be required for this account even if the correct credentials is provided at a later time.|
+|<b>Extensions:</b> <br/>1. The information user has entered is invalid in which case he/she is prompted with an error message indicating that the login attemp was unsuccesful.<br/>2. User has tried to log into an account unsuccesfully for five consecutive times in which case an email confirmation will be required for this account even if the correct credentials is provided at a later time.<br/>3.User can also choose to log in with social media accounts.|
 |<b>Post-conditions:</b> <br/>1. User is logged into the system and is able to use the facilities provided to registered users.|
 
 | <b>Use Case 3: Searching for concerts and users</b> |
@@ -49,7 +49,7 @@
 |<b>Description:</b> A user is able to view an existing concert page.|
 |<b>Triggers:</b> A user navigates to a concert page.|
 |<b>Pre-conditions:</b> <br/>1. A concert page for the related concert exists.|
-|<b>Normal flow of events:</b> <br/>1. User navigates to a page for a concert he/she is interested in by some means available through the user interface e.g. from the home page, through the search facility or through another user's profile.<br/>2. User is displayed the existing content for the related concert including the comments made by other users. <br/>3. In this page, if the user is a registered user, he/she is presented with the options to propose an edit for a certain information, add a comment or mark as "will attend".|
+|<b>Normal flow of events:</b> <br/>1. User navigates to a page for a concert he/she is interested in by some means available through the user interface e.g. from the home page, through the search facility or through another user's profile.<br/>2. User is displayed the existing content for the related concert including the comments made by other users. <br/>3. In this page, if the user is a registered user, he/she is presented with the options to propose an edit for a certain information, add a comment, mark as "will attend" or rate the concert.|
 |<b>Extensions:</b> <br/>1. None|
 |<b>Post-conditions:</b> <br/>1. User is shown the content for the concert he/she is interested in.<br/>2. User is presented the option to mark the concert as "will attend".|
 
