@@ -30,8 +30,8 @@
 - Details of class diagram and sequence diagrams were discussed.
 
 ### Outcomes
-- In accordance with the remarks made by the TA during the PS, we have decided to make some alterations in the use-case diagram.
-- We have decided to create 2 use-case diagrams that cover the complete functionality of the system.
+- In accordance with the remarks made by the TA during PS, we have decided to make some alterations in the use-case diagram.
+- We have decided to create 2 use-case scenarios that cover the complete functionality of the system.
 - We have distributed this week's tasks: correcting the use-case diagram, creation of use-case scenarios, creation of class diagram, creation of use-case diagrams
 - We have decided to use Lucidchart to create class diagram and sequence diagrams.
 
@@ -42,9 +42,9 @@
 * <b>Creation of use-case scenarios:</b> Burak Sofu, Ahmet Buğrahan Taşdan<br/>
 * <b>Class diagram:</b> Halil Ozan Akgül, Rahmetullah Varol<br/>
 * <b>Sequence diagrams:</b> <br/>
-    * <b>Searching for concerts and users:</b> <br/>
-    * <b>Creating a concert page:</b> <br/>
-    * <b>Viewing a concert page:</b> <br/>
-    * <b>Adding comment to a concert page:</b> <br/>
+    * <b>Searching for concerts and users:</b> Onur Kalınağaç<br/>
+    * <b>Creating a concert page:</b> Utku Bozdoğan<br/>
+    * <b>Viewing a concert page:</b> Pınar Baki<br/>
+    * <b>Adding comment to a concert page:</b> Harun Zengin<br/>
     * <b>Viewing another user's profile page:</b> Ozan Kınasakal<br/>
     * <b>Editing user's profile:</b> Alpertunga Ertin<br/>
