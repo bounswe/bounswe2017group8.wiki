@@ -46,5 +46,5 @@
     * <b>Creating a concert page:</b> Utku Bozdoğan<br/>
     * <b>Viewing a concert page:</b> Pınar Baki<br/>
     * <b>Adding comment to a concert page:</b> Harun Zengin<br/>
-    * <b>Viewing another user's profile page:</b> Ozan Kınasakal<br/>
-    * <b>Editing user's profile:</b> Alpertunga Ertin<br/>
+    * <b>Viewing another user's profile page:</b> Alpertunga Ertin<br/>
+    * <b>Editing user's profile:</b> Ozan Kınasakal<br/>
