@@ -1,3 +1,10 @@
+### Use-case Scenarios
+We use use-case scenarios to show functions of our project and demonstrate a real-life example. 
+
+* _Scenario 1_ uses first four of the use-cases which are about registration, login, concert search and concert creation. 
+
+* _Scenario 2_ demonstrates last four of the total eight use-cases which define viewing a concert page, commenting to a concert page, viewing another user's profile page, editing user's profile page.
+
 ## Scenario 1
 Bahadir is a rock lover student who lives in Istanbul. His favourite group is Metallica. He wants to see
 if Metallica is coming to Istanbul any time soon. He searches on the google: "Nearby concerts in Istanbul"
