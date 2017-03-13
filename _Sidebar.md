@@ -32,3 +32,4 @@
 * [Use Case Scenarios](https://github.com/bounswe/bounswe2017group8/wiki/Use-Case-Scenarios)
 * [Web Mock-up](https://github.com/bounswe/bounswe2017group8/wiki/Web-Mock-up)
 * [Android Mock-up](https://github.com/bounswe/bounswe2017group8/wiki/Android-Mock-up)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2017group8/wiki/Sequence-Diagrams)
