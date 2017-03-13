@@ -13,6 +13,9 @@ Ali is a stalker who wants to learn some informations about his platonic girlfri
 3. Ali edits his profile page and adds house music to his favorite music styles.
 4. Ali views the concert page again and he marks as will attend.
 5. Ali wants to draw her platonic girlfriend’s attention so, he adds comment to a concert page.
+6. Ali thinks it is not enough to take her attention and he views his platonic girlfriend profile page.
+7. Ali sees his and her music styles are very different. So, he enters his profile page for editing it again.
+8. Ali changes his music styles with her favorites.
 
 ### Post-conditions:
 
