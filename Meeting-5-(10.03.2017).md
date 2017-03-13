@@ -42,8 +42,8 @@
 * <b>Creation of use-case scenarios:</b> Burak Sofu, Ahmet Buğrahan Taşdan<br/>
 * <b>Class diagram:</b> Halil Ozan Akgül, Rahmetullah Varol<br/>
 * <b>Sequence diagrams:</b> <br/>
-    * <b>Searching for concerts and users:</b> Onur Kalınağaç<br/>
-    * <b>Creating a concert page:</b> Utku Bozdoğan<br/>
+    * <b>Searching for concerts and users:</b> Utku Bozdoğan<br/>
+    * <b>Creating a concert page:</b> Onur Kalınağaç<br/>
     * <b>Viewing a concert page:</b> Pınar Baki<br/>
     * <b>Adding comment to a concert page:</b> Harun Zengin<br/>
     * <b>Viewing another user's profile page:</b> Alpertunga Ertin<br/>
