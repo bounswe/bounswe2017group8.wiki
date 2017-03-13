@@ -1,6 +1,6 @@
 ## Summary
 ## Use Case Diagram
-<img src="http://i.hizliresim.com/Jan7gW.png">http://i.hizliresim.com/V0VAmP.png</a>
+<img src="http://i.hizliresim.com/vbnQqp.png">http://i.hizliresim.com/V0VAmP.png</a>
 
 ## Use Cases
 | <b>Use Case 1: Registration</b> |
