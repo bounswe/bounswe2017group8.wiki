@@ -8,3 +8,7 @@
 # Add Comment to a Concert Page
 
 ![Add Comment to a Concert Page](https://github.com/bounswe/bounswe2017group8/blob/master/Diagrams/Sequence%20Diagram%20-%20Adding%20Comment%20to%20a%20Concert%20Page.jpeg)
+
+# Creating a Concert Page
+
+![Creating a Concert Page](https://github.com/bounswe/bounswe2017group8/blob/master/Diagrams/Creating%20A%20Concert%20Page_SequenceDiagram.png)
