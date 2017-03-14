@@ -11,7 +11,7 @@
 
 # Creating a Concert Page
 
-![Creating a Concert Page](https://github.com/bounswe/bounswe2017group8/blob/master/Diagrams/Creating%20A%20Concert%20Page_SequenceDiagram.png)
+![Creating a Concert Page](https://github.com/bounswe/bounswe2017group8/blob/master/Diagrams/Creating%20a%20Concert%20Page_Sequence%20Diagram.png)
 
 #  Searching for a User or a Concert
 
