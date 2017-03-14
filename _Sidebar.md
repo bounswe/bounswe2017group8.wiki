@@ -24,11 +24,11 @@
 * [API Research](https://github.com/bounswe/bounswe2017group8/wiki/API-Research)
 * [A Social Platform for Musical Concert-Goers](https://github.com/bounswe/bounswe2017group8/wiki/Concerts)
 * [Communication Plan](https://github.com/bounswe/bounswe2017group8/wiki/Communication-Plan)
-* [Requirements] (https://github.com/bounswe/bounswe2017group8/wiki/Requirements) 
+* [Requirements](https://github.com/bounswe/bounswe2017group8/wiki/Requirements) 
 
 ### Project Design
 
-* [Use Cases] (https://github.com/bounswe/bounswe2017group8/wiki/Use-Cases)
+* [Use Cases](https://github.com/bounswe/bounswe2017group8/wiki/Use-Cases)
 * [Use Case Scenarios](https://github.com/bounswe/bounswe2017group8/wiki/Use-Case-Scenarios)
 * [Web Mock-up](https://github.com/bounswe/bounswe2017group8/wiki/Web-Mock-up)
 * [Android Mock-up](https://github.com/bounswe/bounswe2017group8/wiki/Android-Mock-up)
