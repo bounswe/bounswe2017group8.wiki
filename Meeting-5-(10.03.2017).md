@@ -48,3 +48,4 @@
     * <b>Adding comment to a concert page:</b> Harun Zengin<br/>
     * <b>Viewing another user's profile page:</b> Alpertunga Ertin<br/>
     * <b>Editing user's profile:</b> Ozan Kınasakal<br/>
+* Deadline for all tasks: 14 March, 11:00
