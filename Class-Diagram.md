@@ -1,1 +1,1 @@
-![Class Diagram](https://github.com/bounswe/bounswe2017group8/blob/master/Diagrams/Concertify%20Class%20Diagram%20-%20Page%201.jpeg)
+![Class Diagram](https://github.com/bounswe/bounswe2017group8/blob/master/Diagrams/Class_Diagram.jpeg)
