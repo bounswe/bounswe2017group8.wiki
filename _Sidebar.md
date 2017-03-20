@@ -34,3 +34,7 @@
 * [Android Mock-up](https://github.com/bounswe/bounswe2017group8/wiki/Android-Mock-up)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group8/wiki/Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2017group8/wiki/Class-Diagram)
+
+### Milestones
+
+* [Milestone 1](https://github.com/bounswe/bounswe2017group8/wiki/Milestone-1)
