@@ -28,7 +28,7 @@ All were present.
 ## What's Discussed
 
 * Possible mockup tools are reviewed and discussed, then NinjaMock is chosen.
-* Glossery is to be created for techical terms.
+* Glossary is to be created for techical terms.
 * Example mockup illustration made by Rahmetullah is reviewed and details are discussed.
 * What functions of our webapp will be shown by mockup, and what kind of scenario we need is discussed.
 * Search function's details are reconsidered.
