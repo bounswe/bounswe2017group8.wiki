@@ -19,6 +19,7 @@
 * [Meeting-4 (02.03)](https://github.com/bounswe/bounswe2017group8/wiki/Meeting-4-(02.03.2017))
 * [Meeting-5 (10.03)](https://github.com/bounswe/bounswe2017group8/wiki/Meeting-5-(10.03.2017))
 * [Meeting-6 (16.03)](https://github.com/bounswe/bounswe2017group8/wiki/Meeting-6-(16.03.2017))
+* [Meeting-7 (06.04)](https://github.com/bounswe/bounswe2017group8/wiki/Meeting-7--(06.04.2017))
 ### Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group8/wiki/API-Research)
