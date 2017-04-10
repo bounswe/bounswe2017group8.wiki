@@ -26,7 +26,7 @@ Small attempts were made to select a regular meeting time , but failed.
 
 ***
 
-##What we have discussed?
+### What have we discussed?
 
 -API Canditates for the research which were evaluated during the meeting:
 - IBM Watson (This one was selected.)
