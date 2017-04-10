@@ -23,9 +23,9 @@
 
 ***
 
-##What we have discussed?
+### What have we discussed?
 
-* The weekly meeting date
+* The weekly meeting date.
 * Our communication plan.
 * Our project requirements.
 
