@@ -3,7 +3,7 @@
 
 **Objectives:**
 * Creating a deliverable plan for the customer
-* Creating arhitectural system design 
+* Creating architectural system design 
 
 
 **Major Activities**
@@ -14,12 +14,12 @@
 
 3. Mock-ups
 
-4. Uses-Case Scenarios
+4. Use-Case Scenarios
 
 5. System Design
 
 
-**Tools and Technoloies**
+**Tools and Technologies**
 * Ninja Mock
 * Lucidchart
 
@@ -56,7 +56,7 @@
 **Date:** 28.02.2017-04.03-2017
 
 **Tasks:**
-* Creating use-case diagram
+* Creating a use-case diagram
 * Preparing use-cases for different situations
 * Preparing use case scenarios
 
@@ -66,7 +66,7 @@
 **Date:** 07.02.2017-14.03-2017
 
 **Tasks:**
-* Creating class diagram
+* Creating a class diagram
 * Creating sequence diagrams
 
 
@@ -81,6 +81,6 @@
 
 
 **Planned Actions:**
-* We will arrange a meeting with the customer and revise our actions according to his feedbacks.
+* We will arrange a meeting with the customer and revise our actions according to his feedback.
 
 
