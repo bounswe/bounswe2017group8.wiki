@@ -1,0 +1,5 @@
+Test Scenario|Test Case|Preconditions|Test Steps|Test Data|Expected Result
+-------------|---------|-------------|----------|---------|---------------
+Searching for Concerts and Users|Searching for a User|Website is Open<br/>|1.Click on the search bar<br/>2.Enter the search text(A users username or email address)<br/>3.Click search or hit enter|"harunzengin"|Search results are displayed with the best match first, alphabetically.
+Searching for Concerts and Users|Searching for a Concert|Website is Open<br/>|1.Click on the search bar<br/>2.Enter the search text<br/>3.Click search or hit enter|"Duman"|Search results are displayed with the best match first and the closest first historically
+Searching for Concerts and Users|Advanced Search|1.Website is Open<br/>2.Advanced Search Page is open|1.Enter the search text in the desired field or fields<br/>2.Click on the relevant search button or hit enter.|"Zorlu PSM Center"|Concerts that are going to take place in Zorlu PSM Center
