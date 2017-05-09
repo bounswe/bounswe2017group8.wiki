@@ -10,3 +10,6 @@ Viewing Concert Page
 Test Scenario|Test Case|Preconditions|Test Steps|Test Data|Expected Result
 -------------|---------|-------------|----------|---------|---------------
 View a concert|Registered User|User has logged in|1.User arrives at a concert event page by searching or from another user's profile|-|1.User is able to see concert image,description, attendees, location date and comments.<br/>2.User is able to attend, comment, edit or share the concert.
+View a concert|Guest User|-|1.User arrives at a concert event page by searching or from another user's profile|-|User is able to see concert image,description, attendees, location date and comments.
+Request concert edit|The date of the concert has changed|User has logged in|1.User arrives at the concert page by searching or from a user's profile|-|User is either able to edit the concert information or rejected by the community
+Comment on a concert|User has attended the concert and wants to share their thoughts|User has logged in|1.User arrives at a concert event page by searching or from another user's profile. <br/> 2.User enters their comment|"This concert was great! Looking forward to their new album."|Users are able to see the comment and its entry date.
