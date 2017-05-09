@@ -37,6 +37,7 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group8/wiki/Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2017group8/wiki/Class-Diagram)
 * [Project Plan](https://github.com/bounswe/bounswe2017group8/wiki/Project-Plan)
+* [Test Cases](https://github.com/bounswe/bounswe2017group8/wiki/Test-Cases)
 ### Milestones
 
 * [Milestone 1](https://github.com/bounswe/bounswe2017group8/wiki/Milestone-1)
