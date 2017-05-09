@@ -52,3 +52,13 @@ Test Scenario|Test Case|Preconditions|Test Steps|Test Data|Expected Result
 -------------|---------|-------------|----------|---------|---------------
 Editing user profile|Editing user email address|New email address haven't used before<br/>|1.Find your email address in edit profile page<br/>2.Change it to your new email address<br/>3.Activate you new email address via the mail sent|"new@gmail.com"|Email address is changed and activated.
 Editing user profile|Editing favourite genres|Only metal music is selected as favourites<br/>|1.Find favourites part in edit profile page<br/>2.Click on Reggae|"Reggae"|A new favourite music genre is added to your favourites list
+
+## Viewing Concert Page
+
+Test Scenario|Test Case|Preconditions|Test Steps|Test Data|Expected Result|Actual Results|Pass/Fail
+-------------|---------|-------------|----------|---------|---------------|--------------|---------
+View a concert|Registered User|User has logged in|1.User arrives at a concert event page by searching or from another user's profile|-|1.User is able to see concert image,description, attendees, location date and comments.<br/>2.User is able to attend, comment, edit or share the concert.
+View a concert|Guest User|-|1.User arrives at a concert event page by searching or from another user's profile|-|User is able to see concert image,description, attendees, location date and comments.
+Request concert edit|The date of the concert has changed|User has logged in|1.User arrives at the concert page by searching or from a user's profile|-|User is either able to edit the concert information or rejected by the community
+Comment on a concert|User has attended the concert and wants to share their thoughts|User has logged in|1.User arrives at a concert event page by searching or from another user's profile. <br/> 2.User enters their comment|"This concert was great! Looking forward to their new album."|Users are able to see the comment and its entry date.
+Invite another user to concert|Burak Sofu is going to a Metallica concert and wants to invite Alpertunga Ertin to this concert|Buralk is logged in and Alpertunga follows Burak|1.User arrives at a concert event page by searching or from another user's profile <br/> 2.Burak chooses share concert and selects Alpertunga from followed by list. |-|Alpertunga recieves a notification about the concert and Burak's invitation
