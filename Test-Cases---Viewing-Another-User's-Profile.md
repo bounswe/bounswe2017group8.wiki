@@ -7,8 +7,8 @@ Viewing Another User's Profile | Viewing Another User's "Concerts Diary" | 1. We
 
 Viewing Concert Page
 
-Test Scenario|Test Case|Preconditions|Test Steps|Test Data|Expected Result
--------------|---------|-------------|----------|---------|---------------
+Test Scenario|Test Case|Preconditions|Test Steps|Test Data|Expected Result|Actual Results|Pass/Fail
+-------------|---------|-------------|----------|---------|---------------|--------------|---------
 View a concert|Registered User|User has logged in|1.User arrives at a concert event page by searching or from another user's profile|-|1.User is able to see concert image,description, attendees, location date and comments.<br/>2.User is able to attend, comment, edit or share the concert.
 View a concert|Guest User|-|1.User arrives at a concert event page by searching or from another user's profile|-|User is able to see concert image,description, attendees, location date and comments.
 Request concert edit|The date of the concert has changed|User has logged in|1.User arrives at the concert page by searching or from a user's profile|-|User is either able to edit the concert information or rejected by the community
