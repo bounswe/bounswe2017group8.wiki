@@ -6,7 +6,7 @@
 
 * Harun Zengin
 * AlperTunga Ertin
-* Onur Kalınağaç
+* Utku Bozdoğan
 * Pınar Baki
 * Ahmet Buğrahan Taşdan
 * Rahmetullah Varol
