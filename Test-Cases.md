@@ -25,7 +25,7 @@ User with invalid social media account|1. User clicks Login with Facebook or Log
 | -----------      |-------------| ----          | :-----------:  |:---------:|
 | Adding a comment to an existing concert page| 1.Open the concert page. <br/>2.Click on comment button <br/>3.Write a comment<br/>4.Click on post button. | 1.Comment appears in the concert's comments section. <br/><br/>2.If the comment is longer than 5 lines, the first 5 lines of the comment is displayed with an option to show the rest of the comment. |       |           |
 
-## Searching for Concerst and Users
+## Searching for Concerts and Users
 
 Test Scenario|Test Case|Preconditions|Test Steps|Test Data|Expected Result
 -------------|---------|-------------|----------|---------|---------------
